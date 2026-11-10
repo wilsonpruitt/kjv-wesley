@@ -1,0 +1,77 @@
+{
+ "_about": "Repairs applied by scripts/repair_kjv.py after scripts/import_kjv.py. The thiagobodruk en_kjv.json drops six verses (the verses after each drop were renumbered) and splits four standard KJV verses in two. Restored text is from Project Gutenberg #10 (the KJV, public domain), via ~/bible-in-bom/text/kjv.json; it is plain, without this edition's {italics} braces. Found 2026-11-10 by the Scriptura layer survey; see ~/scriptura/LAYERS.md.",
+ "insert": [
+  {
+   "slug": "matthew",
+   "chapter": 2,
+   "verse": 16,
+   "text": "Then Herod, when he saw that he was mocked of the wise men, was exceeding wroth, and sent forth, and slew all the children that were in Bethlehem, and in all the coasts thereof, from two years old and under, according to the time which he had diligently enquired of the wise men.",
+   "source": "Project Gutenberg #10"
+  },
+  {
+   "slug": "matthew",
+   "chapter": 22,
+   "verse": 1,
+   "text": "And Jesus answered and spake unto them again by parables, and said,",
+   "source": "Project Gutenberg #10"
+  },
+  {
+   "slug": "matthew",
+   "chapter": 26,
+   "verse": 38,
+   "text": "Then saith he unto them, My soul is exceeding sorrowful, even unto death: tarry ye here, and watch with me.",
+   "source": "Project Gutenberg #10"
+  },
+  {
+   "slug": "mark",
+   "chapter": 4,
+   "verse": 40,
+   "text": "And he said unto them, Why are ye so fearful? how is it that ye have no faith?",
+   "source": "Project Gutenberg #10"
+  },
+  {
+   "slug": "mark",
+   "chapter": 7,
+   "verse": 11,
+   "text": "But ye say, If a man shall say to his father or mother, It is Corban, that is to say, a gift, by whatsoever thou mightest be profited by me; he shall be free.",
+   "source": "Project Gutenberg #10"
+  },
+  {
+   "slug": "mark",
+   "chapter": 8,
+   "verse": 8,
+   "text": "So they did eat, and were filled: and they took up of the broken meat that was left seven baskets.",
+   "source": "Project Gutenberg #10"
+  }
+ ],
+ "join": [
+  {
+   "slug": "1samuel",
+   "chapter": 20,
+   "verse": 43,
+   "into": "previous",
+   "note": "KJV 1 Sam 20:42 ends 'And he arose and departed: and Jonathan went into the city.'"
+  },
+  {
+   "slug": "1kings",
+   "chapter": 22,
+   "verse": 44,
+   "into": "previous",
+   "note": "KJV 1 Kgs 22:43 runs on through 'Nevertheless the high places were not taken away...'"
+  },
+  {
+   "slug": "3john",
+   "chapter": 1,
+   "verse": 15,
+   "into": "previous",
+   "note": "KJV 3 John has 14 verses; 'Peace be to thee...' ends v.14"
+  },
+  {
+   "slug": "revelation",
+   "chapter": 12,
+   "verse": 18,
+   "into": "next",
+   "note": "KJV Rev 13:1 begins 'And I stood upon the sand of the sea, and saw a beast'"
+  }
+ ]
+}

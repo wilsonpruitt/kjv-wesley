@@ -51,7 +51,7 @@
     "slug": "1samuel",
     "name": "1 Samuel",
     "chapter_count": 31,
-    "verse_count": 811
+    "verse_count": 810
   },
   {
     "slug": "2samuel",
@@ -63,7 +63,7 @@
     "slug": "1kings",
     "name": "1 Kings",
     "chapter_count": 22,
-    "verse_count": 817
+    "verse_count": 816
   },
   {
     "slug": "2kings",
@@ -237,13 +237,13 @@
     "slug": "matthew",
     "name": "Matthew",
     "chapter_count": 28,
-    "verse_count": 1068
+    "verse_count": 1071
   },
   {
     "slug": "mark",
     "name": "Mark",
     "chapter_count": 16,
-    "verse_count": 675
+    "verse_count": 678
   },
   {
     "slug": "luke",
@@ -381,7 +381,7 @@
     "slug": "3john",
     "name": "3 John",
     "chapter_count": 1,
-    "verse_count": 15
+    "verse_count": 14
   },
   {
     "slug": "jude",
@@ -393,6 +393,6 @@
     "slug": "revelation",
     "name": "Revelation",
     "chapter_count": 22,
-    "verse_count": 405
+    "verse_count": 404
   }
 ]

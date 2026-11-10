@@ -13,7 +13,7 @@ kjv-wesley/
 │   ├── index_wesley_notes.py     CCEL → data/notes/<slug>.json (verse-keyed)
 │   └── import_kjv.py             en_kjv.json → data/kjv/<slug>.json
 ├── data/
-│   ├── kjv/                      66 books, 31,100 verses
+│   ├── kjv/                      66 books, 31,102 verses
 │   └── notes/                    66 books, 17,920 Wesley notes
 ├── web/                          Next.js 16 reader
 └── print/                        (future) Wroot Press companion volume
@@ -29,7 +29,15 @@ python3.11 scripts/index_wesley_notes.py
 curl -sL -o /tmp/en_kjv.json \
   https://raw.githubusercontent.com/thiagobodruk/bible/master/json/en_kjv.json
 python3.11 scripts/import_kjv.py
+python3.11 scripts/repair_kjv.py        # restores 6 dropped verses, rejoins 4 split ones → 31,102
+python3.11 scripts/build_search_index.py
 ```
+
+The thiagobodruk source drops Matt 2:16, 22:1, 26:38 and Mark 4:40, 7:11, 8:8 (renumbering
+everything after each drop) and splits 1 Sam 20:42, 1 Kgs 22:43, 3 John 14 and Rev 13:1 in two.
+`scripts/repair_kjv.py` fixes all ten from `raw/kjv-repairs.json` (restored text: Project Gutenberg
+#10, plain, without this edition's {italics} braces) and checks the total. Every verse was then
+compared with the Gutenberg KJV (2026-11-10): all 31,102 keys present, text in agreement.
 
 ## Dev server
 
