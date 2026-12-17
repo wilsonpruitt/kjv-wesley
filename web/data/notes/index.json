@@ -3,7 +3,7 @@
     "slug": "matthew",
     "name": "Matthew",
     "testament": "NT",
-    "note_count": 696,
+    "note_count": 698,
     "chapter_count": 28,
     "max_chapter": 28
   },
@@ -11,7 +11,7 @@
     "slug": "mark",
     "name": "Mark",
     "testament": "NT",
-    "note_count": 308,
+    "note_count": 309,
     "chapter_count": 16,
     "max_chapter": 16
   },
@@ -19,7 +19,7 @@
     "slug": "luke",
     "name": "Luke",
     "testament": "NT",
-    "note_count": 585,
+    "note_count": 586,
     "chapter_count": 24,
     "max_chapter": 24
   },
@@ -35,7 +35,7 @@
     "slug": "acts",
     "name": "Acts",
     "testament": "NT",
-    "note_count": 669,
+    "note_count": 670,
     "chapter_count": 28,
     "max_chapter": 28
   },
@@ -211,7 +211,7 @@
     "slug": "revelation",
     "name": "Revelation",
     "testament": "NT",
-    "note_count": 366,
+    "note_count": 367,
     "chapter_count": 22,
     "max_chapter": 22
   },
@@ -219,7 +219,7 @@
     "slug": "genesis",
     "name": "Genesis",
     "testament": "OT",
-    "note_count": 540,
+    "note_count": 544,
     "chapter_count": 50,
     "max_chapter": 50
   },
@@ -235,7 +235,7 @@
     "slug": "leviticus",
     "name": "Leviticus",
     "testament": "OT",
-    "note_count": 471,
+    "note_count": 472,
     "chapter_count": 27,
     "max_chapter": 27
   },

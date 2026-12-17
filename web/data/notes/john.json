@@ -4,7 +4,9 @@
   "testament": "NT",
   "header": "THE GOSPEL ACCORDING TO ST. JOHN",
   "intro": "In this book is set down the history of the Son of God dwelling among men; that,\n\nI. Of the first days, where the apostle, premising the sum of the whole Chap. i, 1-14 Mentions the testimony given by John, after the baptism of Christ, and the first calling of some of the apostles. Here is noted what fell out,\n\nThe first day 15-28\n\nThe day after 29-34\n\nThe day after 35-42\n\nThe day after 43-52\n\nThe third day ii, 1-11\n\nAfter this 12\n\nII. Of the two years between, spent chiefly in journeys to and from Jerusalem,\n\nA. The first journey, to the passover 13\n\na. Transactions in the city,\n\n1. Zeal for his Father's house 14-22\n\n2. The power and wisdom of Jesus 23-25\n\n3. The instruction of Nicodemus iii, 1-21\n\nb. His abode in Judea; the rest of John's testimony 22-36\n\nc. His journey through Samaria (where he confers with the Samaritan woman) into Galilee, where he heals the nobleman's son iv, 1-54\n\nB. The second journey to the feast of pentecost. Here may be observed transactions,\n\na. In the city, relating to the impotent man, healed at the pool of Bethesda v, 1-47\n\nb. In Galilee, before the second passover and after. Here we may note,\n\n1. His feeding the five thousand vi, 1-14\n\n2. Walking upon the sea 15-21\n\n3. Discourse of himself, as the bread of life 22-59\n\n4. Reproof of those who objected to it 60-65\n\n5. Apostasy of many, and steadiness of the apostles 66-71\n\n6. His continuance in Galilee ` vii, 1\n\nC. The third journey, to the feast of tabernacles 2-13 Here may be observed transactions,\n\na. In the city,\n\n1. In the middle and end of the feast 14-53 viii; Where note,\n\n1. The woman taken in adultery 2-12\n\n2. Christ's preaching and vindicating his doctrine 13-30\n\n3. His confuting the Jews and escape from them 31-59\n\n4. His healing the man born blind ix, 1-7\n\n5. Several discourses on that occasion 8-41\n\n6. Christ the Door and the Shepherd of the sheep, 1-18\n\n7. Different opinions concerning him 19-21\n\n2. At the feast of the dedication. here occur,\n\n1. His disputes with the Jews Chap. x, 22-38\n\n2. His escaping their fury 39\n\nb. Beyond Jordan 40-42\n\nIII. Of the last days, which were,\n\nA. Before the great week, where we may note,\n\na. The two days spent out of Judea, while Lazarus was sick and died xi, 1-6\n\nb. The journey into Judea; the raising of Lazarus; the advice of Caiaphas; Jesus's abode in Ephraim; the order given by his adversaries 7-57\n\nc. The sixth day, before the passover; the supper at Bethany; the ointment poured on Jesus xii, 1-11\n\nB. In the great week, wherein was the third passover, occur,\n\na. On the three former days, his royal entry into the city; the desire of the Greeks; the obstinacy of the Jews; the testimony given to Jesus from heaven 12-50\n\nb. On the fourth day, the washing the feet of the disciples; the discovery of the traitor, and his going out by night xiii, 1-30\n\nc. On the fifth day,\n\n1. His discourse\n\n1. Before the paschal supper 31, xiv, 1-31\n\n2. After it xv, and xvi.\n\n2. His prayer xvii, 1-26\n\n3. The beginning of his passion,\n\n1. In the garden xviii, 1-11\n\n2. In Caiaphas's house 12-27\n\nd. On the sixth day,\n\n1. His passion under Pilate,\n\n1. In the palace of Pilate 28 xix, 1-16\n\n2. On the cross 17-30\n\n2. His death 30-37\n\n3. His burial 38-42\n\nC. After the great week,\n\na. On the day of the resurrection xx, 1-25\n\nb. Eight days after 26-31\n\nc. After that\n\n1. He appears to his disciples at the sea of Tiberias. xxi, 1-14\n\n2. Orders Peter to feed his sheep and lambs 15-17\n\n3. Foretells the manner of Peter's death, and checks his curiosity about St John 18-23\n\n4. The conclusion 24, 25\n\nTHE GOSPEL OF JOHN",
-  "synopses": {},
+  "synopses": {
+    "17": "In this chapter our Lord prays,\n\n1. For himself, ver. 1-5. John xvii, 1-5\n\n2. For the apostles, ver. 6-19; John xvii, 6-19 and again, ver. 24- 26. John xvii, 24-26\n\n3. For all believers, ver. 20-23. John xvii, 20-23 And\n\n4. For the world, ver. 21-23. John xvii, 21-23 In his prayer he comprises all he had said from 31, and seals, as it were, all he had hitherto done, beholding things past, present, and to come. This chapter contains the easiest words, and the deepest sense of any in all the Scripture: yet is here no incoherent rhapsody, but the whole is closely and exactly connected."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -3343,35 +3345,35 @@
       "verse_start": 30,
       "verse_end": 30,
       "lemma": "Thou knowest all things",
-      "comment": "Even our hearts. Although no question is asked thee, yet thou answerest the thoughts of every one. By this we believe that thou camest forth from God - They, as it were, echo back the words which he had spoken in ver. 27, implying, We believe in God; we believe also in thee. In this chapter our Lord prays,"
+      "comment": "Even our hearts. Although no question is asked thee, yet thou answerest the thoughts of every one. By this we believe that thou camest forth from God - They, as it were, echo back the words which he had spoken in ver. 27, implying, We believe in God; we believe also in thee."
     },
     {
       "chapter": 17,
       "verse_start": 1,
       "verse_end": 1,
-      "lemma": "",
-      "comment": "For himself, ver. 1-5. John xvii, 1-5"
+      "lemma": "Father",
+      "comment": "This simplicity of appellation highly became the only- begotten Son of God; to which a believer then makes the nearest approach, when he is fullest of love and humble confidence. The hour is come - The appointed time for it; glorify thy Son - The Son glorified the Father, both before and after his own glorification. When he speaks to the Father he does not style himself the Son of man."
     },
     {
       "chapter": 17,
       "verse_start": 2,
       "verse_end": 2,
-      "lemma": "",
-      "comment": "For the apostles, ver. 6-19; John xvii, 6-19 and again, ver. 24- 26. John xvii, 24-26"
+      "lemma": "As thou hast given him power over all flesh",
+      "comment": "This answers to glorify thy Son. That he may give eternal life, &c.-This answers to that thy Son may glorify thee. To all whom thou hast given him - To all believers. This is a clear proof that Christ designed his sacrifice should avail for all: yea, that all flesh, every man, should partake of everlasting life. For as the Father had given him power over all flesh, so he gave himself a ransom for all."
     },
     {
       "chapter": 17,
       "verse_start": 3,
       "verse_end": 3,
-      "lemma": "",
-      "comment": "For all believers, ver. 20-23. John xvii, 20-23 And"
+      "lemma": "To know",
+      "comment": "By loving, holy faith, thee the only true God - The only cause and end of all things; not excluding the Son and the Holy Ghost, no more than the Father is excluded from being Lord, 1 Cor. viii, 6; but the false gods of the heathens; and Jesus Christ - As their prophet, priest, and king: this is life eternal - It is both the way to, and the essence of, everlasting happiness."
     },
     {
       "chapter": 17,
       "verse_start": 4,
       "verse_end": 4,
-      "lemma": "",
-      "comment": "For the world, ver. 21-23. John xvii, 21-23 In his prayer he comprises all he had said from 31, and seals, as it were, all he had hitherto done, beholding things past, present, and to come. This chapter contains the easiest words, and the deepest sense of any in all the Scripture: yet is here no incoherent rhapsody, but the whole is closely and exactly connected.\n\n1. Father - This simplicity of appellation highly became the only- begotten Son of God; to which a believer then makes the nearest approach, when he is fullest of love and humble confidence. The hour is come - The appointed time for it; glorify thy Son - The Son glorified the Father, both before and after his own glorification. When he speaks to the Father he does not style himself the Son of man.\n\n2. As thou hast given him power over all flesh - This answers to glorify thy Son. That he may give eternal life, &c.-This answers to that thy Son may glorify thee. To all whom thou hast given him - To all believers. This is a clear proof that Christ designed his sacrifice should avail for all: yea, that all flesh, every man, should partake of everlasting life. For as the Father had given him power over all flesh, so he gave himself a ransom for all.\n\n3. To know - By loving, holy faith, thee the only true God - The only cause and end of all things; not excluding the Son and the Holy Ghost, no more than the Father is excluded from being Lord, 1 Cor. viii, 6; but the false gods of the heathens; and Jesus Christ - As their prophet, priest, and king: this is life eternal - It is both the way to, and the essence of, everlasting happiness.\n\n4. I have finished the work - Thus have I glorified thee, laying the foundation of thy kingdom on earth."
+      "lemma": "I have finished the work",
+      "comment": "Thus have I glorified thee, laying the foundation of thy kingdom on earth."
     },
     {
       "chapter": 17,

@@ -246,6 +246,25 @@ def looks_like_real_verse_leader(payload: str, n: Note) -> bool:
     return True
 
 
+def words(s: str) -> str:
+    return " " + " ".join(re.findall(r"[a-z]+", s.lower().replace("'", ""))) + " "
+
+
+def kjv_verses(slug: str) -> dict[tuple[int, int], str]:
+    data = json.loads((ROOT / "data" / "kjv" / f"{slug}.json").read_text(encoding="utf-8"))
+    return {(c["chapter"], v["verse"]): words(v["text"]) for c in data["chapters"] for v in c["verses"]}
+
+
+def quotes_verse(slug: str, chapter: int, verse: int, payload: str) -> bool:
+    """Does the paragraph open by quoting its own verse? Tells a real note with a long
+    lemma (Matt 25:31) from the next item of a numbered list."""
+    lemma, dash, _ = RE_VERSE.match(payload).group(3).partition(" - ")
+    opening = words(lemma).split()[:4]
+    if not dash or len(opening) < 3:
+        return False
+    return f" {' '.join(opening)} " in kjv_verses(slug).get((chapter, verse), "")
+
+
 def parse_file(path: Path) -> tuple[list[Book], dict[str, str]]:
     raw = path.read_text(encoding="utf-8", errors="replace").splitlines(keepends=False)
     books: list[Book] = []
@@ -363,6 +382,10 @@ def parse_file(path: Path) -> tuple[list[Book], dict[str, str]]:
                 in_intro = False
 
             # Decide: real verse leader, or a continuation of a sub-bullet list?
+            if (in_sublist and note.verse_start > max_verse_in_chapter
+                    and quotes_verse(current.slug, current_chapter, note.verse_start, payload)):
+                in_sublist = False
+
             is_renumber = note.verse_start <= max_verse_in_chapter
             looks_real = looks_like_real_verse_leader(payload, note)
 
@@ -386,6 +409,20 @@ def parse_file(path: Path) -> tuple[list[Book], dict[str, str]]:
         else:
             if in_intro:
                 intro_buf.append(payload)
+            elif current_chapter is not None and max_verse_in_chapter == 0:
+                # Straight after a chapter heading: never part of the previous
+                # chapter's last note. Either verse 1 with its number missing
+                # (Mark 3, Luke 16, Acts 26) or a synopsis with no ruler.
+                lemma, dash, comment = payload.partition(" - ")
+                if dash and len(lemma) <= 60:
+                    current.notes.append(Note(current_chapter, 1, 1, lemma.strip(), comment.strip()))
+                    max_verse_in_chapter = 1
+                elif payload.endswith((",", ":")):
+                    seen = current.synopses.get(current_chapter)
+                    syn_buf = ([seen] if seen else []) + [payload]  # numbered items follow
+                else:
+                    seen = current.synopses.get(current_chapter)
+                    current.synopses[current_chapter] = f"{seen}\n\n{payload}" if seen else payload
             elif current.notes:
                 current.notes[-1].comment += " " + payload
 
