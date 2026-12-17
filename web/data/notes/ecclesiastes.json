@@ -3,29 +3,22 @@
   "name": "Ecclesiastes",
   "testament": "OT",
   "header": "THE BOOK OF ECCLESIASTES",
-  "intro": "Three things are to be observed concerning this book.",
+  "intro": "Three things are to be observed concerning this book.\n\n1. The author; who was Solomon, as is manifest both from the common consent of Jewish and Christian writers, and from the express words of the first verse. That he wrote it in his old age, is more than probable from divers passages in it, as, that he did it after his buildings, chap. ii, 4, which yet took up twenty years of his life, 1 Kings ix, 10, and after some considerable enjoyment of them, and planting of gardens, and orchards, and reaping the fruit of them, chap. ii, 5, 6, and after long and much consideration and experience of all those methods in which men expect to find happiness, chap. vii, 27, &c. So this book was written by him, as a publick testimony of his repentance and detestation of those wicked courses to which he had addicted himself: wherein he followed the example of his father David, who, after his sad fall, penned the fifty-first psalm. And the truth of this opinion may be confirmed by that expression, 2 Chron. xi, 17. They walked in the way of David and Solomon; that is, wherein they walked, both before their falls, and after their repentance.\n\n2. The method of it. For whereas there are some passages in it which seem impious; it must be considered, that it is in part dramatical; that Solomon speaks most things in his own name, but some things in the names of ungodly men, as is undeniably manifest both front the scope and design of the book, as it is expressed both in the beginning and in the conclusion of it, and from his serious and large disputation against those wicked principles and courses. And this way of writing is not unusual among both sacred and profane writers.\n\n3. The design of it; which is, to describe man's true happiness, and the way leading to it. This he does both negatively, proving, that it is not to be found either in secular wisdom, or in sensual pleasures, or in worldly greatness and glory, or in abundance of riches, or in a vain profession of religion: and positively, shewing, that it is to be had only in the fear of God and obedience to his laws, which alone can give a man a chearful enjoyment of his present comforts, and an assurance of his everlasting happiness.",
+  "synopses": {
+    "1": "The title of the book, ver. 1. The general doctrine, All is vanity, ver. 2, 3. Proved from the shortness of life, and the perpetual changes of all the creatures, ver. 4-7. From the unsatisfying toil of men, and the return of the same things over again, ver. 8-11. The vanity of knowledge, ver. 12-18.",
+    "2": "Solomon shews, that there is no true happiness to be had in mirth and the pleasures of sense, ver. 1-11. He considers wisdom again, and owns it to be an excellent thing, and yet insufficient to give happiness, ver. 12-16. He shews that business and wealth are only vanity and vexation of spirit, ver. 17-23. And that if there be any good therein, it is only to these who sit loose to them, ver. 24- 26.",
+    "3": "Solomon proves, that we ought to make use of what God has given us, by shewing the mutability of all human affairs, ver. 1- 10. The immutability and unsearchableness of the Divine counsels, ver. 11-15. The vanity of honour and power, often an instrument of oppression, for which God will judge the oppressors, ver. 16, 17. Whose condition in this world is no better than that of brutes, ver. 18-21. Therefore live well, ver. 22.",
+    "4": "The misery of the oppressed and the oppressor, ver. 1-3. Of being envied, which occasions sloth in others, ver. 4-6. The folly of hoarding up wealth, ver. 7, 8. The benefit of society, ver. 9-12. The mutability even of the royal dignity, thro' the foolishness of the prince, and the fickleness of the people, ver. 13-16.",
+    "5": "Solomon here discourses of the worship of God, as a remedy against all these vanities, but warns us of vanities therein, ver. 1-7. Directs us to eye God as our judge, ver. 8. Shews the vanity of riches, ver. 9-17. And recommends the chearful use of what God has given us, ver. 18-20.",
+    "6": "The vanity of riches without use, ver. 1-6. They are unsatisfactory, ver. 7-10. It is folly to think of happiness in the things of this world, ver. 11, 12.",
+    "7": "Solomon here recommends seriousness, ver. 1-6 Calmness of spirit, ver. 7-10. Wisdom, ver. 11, 12. Suiting ourselves to every condition, ver. 13, 14. The advice of an infidel answered, ver. 15-18. The praise of wisdom, ver. 19. All men are sinners, ver. 20. Mind not the censures of others, ver. 21, 22. Solomon's experience of men and women, ver. 23-29.",
+    "8": "The benefit of wisdom, ver. 1. honour the king and obey God, ver. 2-5. Prepare for sudden evils, and for death, ver. 6-8. Marvel not at oppression, or the present impunity of the wicked, ver. 9-11. It shall be well with the good, and ill with the wicked, though not immediately, ver. 12-14. Therefore cheerfully use the gifts of God, and acquiesce in his will, ver. 15-17",
+    "9": "Outward things come to good and bad men alike, ver. 1-3. Death puts an end to all, ver. 4-6. Therefore enjoy the comforts and mind the business of life while it lasts, ver. 7-10. God's providence dispenses all things, ver. 11, 12. Wisdom often makes men very useful, and yet gains them little respect, ver. 13-18.",
+    "10": "Observations on wisdom and folly, ver. 1-3. On rulers, ver. 4-7. Miscellany observations, ver. 8-11. On governing the tongue, ver. 12-14. More miscellany observations, ver. 15-20.",
+    "11": "An exhortation to works of charity, ver. 1-6. An admonition to prepare betimes for death and judgment, ver. 7-10.",
+    "12": "An exhortation to remember God in youth, enforced from the calamities of old age, and the change which death will make, ver. 1-7. The conclusion, All is vanity, ver. 8. The preacher's end in this book, ver. 9-12. The sum of all, to fear God and keep his commandments, in consideration of the judgment to come, ver. 13, 14."
+  },
   "notes": [
-    {
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "lemma": "",
-      "comment": "The author; who was Solomon, as is manifest both from the common consent of Jewish and Christian writers, and from the express words of the first verse. That he wrote it in his old age, is more than probable from divers passages in it, as, that he did it after his buildings, chap. ii, 4, which yet took up twenty years of his life, 1 Kings ix, 10, and after some considerable enjoyment of them, and planting of gardens, and orchards, and reaping the fruit of them, chap. ii, 5, 6, and after long and much consideration and experience of all those methods in which men expect to find happiness, chap. vii, 27, &c. So this book was written by him, as a publick testimony of his repentance and detestation of those wicked courses to which he had addicted himself: wherein he followed the example of his father David, who, after his sad fall, penned the fifty-first psalm. And the truth of this opinion may be confirmed by that expression, 2 Chron. xi, 17. They walked in the way of David and Solomon; that is, wherein they walked, both before their falls, and after their repentance."
-    },
-    {
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "lemma": "",
-      "comment": "The method of it. For whereas there are some passages in it which seem impious; it must be considered, that it is in part dramatical; that Solomon speaks most things in his own name, but some things in the names of ungodly men, as is undeniably manifest both front the scope and design of the book, as it is expressed both in the beginning and in the conclusion of it, and from his serious and large disputation against those wicked principles and courses. And this way of writing is not unusual among both sacred and profane writers."
-    },
-    {
-      "chapter": 1,
-      "verse_start": 3,
-      "verse_end": 3,
-      "lemma": "",
-      "comment": "The design of it; which is, to describe man's true happiness, and the way leading to it. This he does both negatively, proving, that it is not to be found either in secular wisdom, or in sensual pleasures, or in worldly greatness and glory, or in abundance of riches, or in a vain profession of religion: and positively, shewing, that it is to be had only in the fear of God and obedience to his laws, which alone can give a man a chearful enjoyment of his present comforts, and an assurance of his everlasting happiness. The title of the book, ver. 1. The general doctrine, All is vanity, ver. 2, 3. Proved from the shortness of life, and the perpetual changes of all the creatures, ver. 4-7. From the unsatisfying toil of men, and the return of the same things over again, ver. 8-11. The vanity of knowledge, ver. 12-18."
-    },
     {
       "chapter": 1,
       "verse_start": 1,
@@ -143,7 +136,7 @@
       "verse_start": 18,
       "verse_end": 18,
       "lemma": "Grief",
-      "comment": "Or, displeasure within himself, and against his present condition. Sorrow - Which he does many ways, because he gets his knowledge with hard and wearisome labour, both of mind and body, with the consumption of his spirits, and shortening of his life; because he is often deceived with knowledge falsely so called, and often mistakes error for truth, and is perplexed with manifold doubts, from which ignorant men are wholly free; because he hath the clearer prospect into, and quicker sense of his own ignorance, and infirmities, and disorders, and withal how vain and ineffectual all his knowledge is for the prevention or removal of them; and because his knowledge is very imperfect and unsatisfying, yet increasing his thirst after more knowledge; lastly, because his knowledge quickly fades and dies with him, and then leaves him in no better, and possibly in a much worse condition than the meanest and most unlearned man in the world. Solomon shews, that there is no true happiness to be had in mirth and the pleasures of sense, ver. 1-11. He considers wisdom again, and owns it to be an excellent thing, and yet insufficient to give happiness, ver. 12-16. He shews that business and wealth are only vanity and vexation of spirit, ver. 17-23. And that if there be any good therein, it is only to these who sit loose to them, ver. 24- 26."
+      "comment": "Or, displeasure within himself, and against his present condition. Sorrow - Which he does many ways, because he gets his knowledge with hard and wearisome labour, both of mind and body, with the consumption of his spirits, and shortening of his life; because he is often deceived with knowledge falsely so called, and often mistakes error for truth, and is perplexed with manifold doubts, from which ignorant men are wholly free; because he hath the clearer prospect into, and quicker sense of his own ignorance, and infirmities, and disorders, and withal how vain and ineffectual all his knowledge is for the prevention or removal of them; and because his knowledge is very imperfect and unsatisfying, yet increasing his thirst after more knowledge; lastly, because his knowledge quickly fades and dies with him, and then leaves him in no better, and possibly in a much worse condition than the meanest and most unlearned man in the world."
     },
     {
       "chapter": 2,
@@ -304,7 +297,7 @@
       "verse_start": 26,
       "verse_end": 26,
       "lemma": "Wisdom",
-      "comment": "To direct him how to use his comforts aright; that so they may be blessings, and not curses to him. Joy - A thankful contented mind. To heap up - He giveth him up to insatiable desires, and wearisome labours, that he may leave it to others, yea to such as he least desired, to good and virtuous men. Solomon proves, that we ought to make use of what God has given us, by shewing the mutability of all human affairs, ver. 1- 10. The immutability and unsearchableness of the Divine counsels, ver. 11-15. The vanity of honour and power, often an instrument of oppression, for which God will judge the oppressors, ver. 16, 17. Whose condition in this world is no better than that of brutes, ver. 18-21. Therefore live well, ver. 22."
+      "comment": "To direct him how to use his comforts aright; that so they may be blessings, and not curses to him. Joy - A thankful contented mind. To heap up - He giveth him up to insatiable desires, and wearisome labours, that he may leave it to others, yea to such as he least desired, to good and virtuous men."
     },
     {
       "chapter": 3,
@@ -458,7 +451,7 @@
       "verse_start": 22,
       "verse_end": 22,
       "lemma": "Better",
-      "comment": "For a man's present satisfaction. Should rejoice - That he comfortably enjoys what God hath given him. His portion - This is the benefit of his labours. For - When once he is dead he shall never return to see into whose hands his estate falls. The misery of the oppressed and the oppressor, ver. 1-3. Of being envied, which occasions sloth in others, ver. 4-6. The folly of hoarding up wealth, ver. 7, 8. The benefit of society, ver. 9-12. The mutability even of the royal dignity, thro' the foolishness of the prince, and the fickleness of the people, ver. 13-16."
+      "comment": "For a man's present satisfaction. Should rejoice - That he comfortably enjoys what God hath given him. His portion - This is the benefit of his labours. For - When once he is dead he shall never return to see into whose hands his estate falls."
     },
     {
       "chapter": 4,
@@ -556,7 +549,7 @@
       "verse_start": 16,
       "verse_end": 16,
       "lemma": "No end",
-      "comment": "This humour of the common people hath no end, but passes from one generation to another. Before them - Before the present generation. And so here are three generations of people noted, the authors of the present change, and their parents, and their children; and all are observed to have the same inclinations. In him - They shall be as weary of the successor, though a wise and worthy prince, as their parents were of his foolish predecessor. Solomon here discourses of the worship of God, as a remedy against all these vanities, but warns us of vanities therein, ver. 1-7. Directs us to eye God as our judge, ver. 8. Shews the vanity of riches, ver. 9-17. And recommends the chearful use of what God has given us, ver. 18-20."
+      "comment": "This humour of the common people hath no end, but passes from one generation to another. Before them - Before the present generation. And so here are three generations of people noted, the authors of the present change, and their parents, and their children; and all are observed to have the same inclinations. In him - They shall be as weary of the successor, though a wise and worthy prince, as their parents were of his foolish predecessor."
     },
     {
       "chapter": 5,
@@ -668,7 +661,7 @@
       "verse_start": 20,
       "verse_end": 20,
       "lemma": "Remember",
-      "comment": "So as to disquiet himself. The days - The troubles; days being put here for evil, or, sad days. Answereth - His desires, in giving him solid joy and comfort. The vanity of riches without use, ver. 1-6. They are unsatisfactory, ver. 7-10. It is folly to think of happiness in the things of this world, ver. 11, 12."
+      "comment": "So as to disquiet himself. The days - The troubles; days being put here for evil, or, sad days. Answereth - His desires, in giving him solid joy and comfort."
     },
     {
       "chapter": 6,
@@ -745,7 +738,7 @@
       "verse_start": 12,
       "verse_end": 12,
       "lemma": "Who knoweth",
-      "comment": "No man certainly knows what is better for him here, whether to be high or low, rich or poor. Vain life - Life itself is a vain and uncertain thing, and therefore all things which depend on it must be so too. While - While it abides, hath nothing solid, or substantial in it, and which speedily passes away, and leaves no sign behind it. For - And as no man can be happy with these things while he lives, so he can have no content in leaving them to others, because he knows not either who shall possess them, or how the future owners will use or abuse them. Solomon here recommends seriousness, ver. 1-6 Calmness of spirit, ver. 7-10. Wisdom, ver. 11, 12. Suiting ourselves to every condition, ver. 13, 14. The advice of an infidel answered, ver. 15-18. The praise of wisdom, ver. 19. All men are sinners, ver. 20. Mind not the censures of others, ver. 21, 22. Solomon's experience of men and women, ver. 23-29."
+      "comment": "No man certainly knows what is better for him here, whether to be high or low, rich or poor. Vain life - Life itself is a vain and uncertain thing, and therefore all things which depend on it must be so too. While - While it abides, hath nothing solid, or substantial in it, and which speedily passes away, and leaves no sign behind it. For - And as no man can be happy with these things while he lives, so he can have no content in leaving them to others, because he knows not either who shall possess them, or how the future owners will use or abuse them."
     },
     {
       "chapter": 7,
@@ -913,7 +906,7 @@
       "verse_start": 29,
       "verse_end": 29,
       "lemma": "Lo, this",
-      "comment": "Though I could not find out all the streams of wickedness, and their infinite windings and turnings, yet I have discovered the fountain of it, Original sin, and the corruption of nature, which is both in men and women. That - God made our first parents, Adam and Eve. Upright - Hebrew. right: without any imperfection or corruption, conformable to his nature and will, after his own likeness. They - Our first parents, and after them their posterity. Sought out - Were not contented with their present state, but studied new ways of making themselves more wise and happy, than God had made them. And we, their wretched children, are still prone to forsake the certain rule of God's word, and the true way to happiness, and to seek new methods of attaining it. The benefit of wisdom, ver. 1. honour the king and obey God, ver. 2-5. Prepare for sudden evils, and for death, ver. 6-8. Marvel not at oppression, or the present impunity of the wicked, ver. 9-11. It shall be well with the good, and ill with the wicked, though not immediately, ver. 12-14. Therefore cheerfully use the gifts of God, and acquiesce in his will, ver. 15-17"
+      "comment": "Though I could not find out all the streams of wickedness, and their infinite windings and turnings, yet I have discovered the fountain of it, Original sin, and the corruption of nature, which is both in men and women. That - God made our first parents, Adam and Eve. Upright - Hebrew. right: without any imperfection or corruption, conformable to his nature and will, after his own likeness. They - Our first parents, and after them their posterity. Sought out - Were not contented with their present state, but studied new ways of making themselves more wise and happy, than God had made them. And we, their wretched children, are still prone to forsake the certain rule of God's word, and the true way to happiness, and to seek new methods of attaining it."
     },
     {
       "chapter": 8,
@@ -1018,7 +1011,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "I beheld",
-      "comment": "I considered the counsels and ways of God, and the various methods of his providence, and the reasons of them. Find out - No man, though ever so wise, is able fully and perfectly to understand these things. And therefore it is best for man not to perplex himself with endless enquiries, but quietly to submit to God's will and providence, and to live in the fear of God, and the comfortable enjoyment of his blessing. Outward things come to good and bad men alike, ver. 1-3. Death puts an end to all, ver. 4-6. Therefore enjoy the comforts and mind the business of life while it lasts, ver. 7-10. God's providence dispenses all things, ver. 11, 12. Wisdom often makes men very useful, and yet gains them little respect, ver. 13-18."
+      "comment": "I considered the counsels and ways of God, and the various methods of his providence, and the reasons of them. Find out - No man, though ever so wise, is able fully and perfectly to understand these things. And therefore it is best for man not to perplex himself with endless enquiries, but quietly to submit to God's will and providence, and to live in the fear of God, and the comfortable enjoyment of his blessing."
     },
     {
       "chapter": 9,
@@ -1123,7 +1116,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "Of wise men",
-      "comment": "Though poor. In quiet - Uttered with a modest and low voice. The cry - The clamourous discourses of a rich and potent, but foolish man. Observations on wisdom and folly, ver. 1-3. On rulers, ver. 4-7. Miscellany observations, ver. 8-11. On governing the tongue, ver. 12-14. More miscellany observations, ver. 15-20."
+      "comment": "Though poor. In quiet - Uttered with a modest and low voice. The cry - The clamourous discourses of a rich and potent, but foolish man."
     },
     {
       "chapter": 10,
@@ -1221,7 +1214,7 @@
       "verse_start": 20,
       "verse_end": 20,
       "lemma": "Thy thought",
-      "comment": "In the most secret manner. The rich - Princes or governors. A bird - The king will hear of it by unknown and unsuspected hands, as if a bird had heard and carried the report of it. An exhortation to works of charity, ver. 1-6. An admonition to prepare betimes for death and judgment, ver. 7-10."
+      "comment": "In the most secret manner. The rich - Princes or governors. A bird - The king will hear of it by unknown and unsuspected hands, as if a bird had heard and carried the report of it."
     },
     {
       "chapter": 11,
@@ -1291,7 +1284,7 @@
       "verse_start": 10,
       "verse_end": 10,
       "lemma": "Sorrow",
-      "comment": "Sensual and disorderly lusts, which he elegantly calls sorrow, to intimate, that although such practices at present gratify mens senses, yet they will shortly bring them to intolerable sorrows. Evil - All evil desires, tho' now they seem good to thee. Vanity - Most vain. The time of youth is vanishing and transitory, and old age and death will speedily come, against which every wise man will take care to lay in solid provisions and comforts. An exhortation to remember God in youth, enforced from the calamities of old age, and the change which death will make, ver. 1-7. The conclusion, All is vanity, ver. 8. The preacher's end in this book, ver. 9-12. The sum of all, to fear God and keep his commandments, in consideration of the judgment to come, ver. 13, 14."
+      "comment": "Sensual and disorderly lusts, which he elegantly calls sorrow, to intimate, that although such practices at present gratify mens senses, yet they will shortly bring them to intolerable sorrows. Evil - All evil desires, tho' now they seem good to thee. Vanity - Most vain. The time of youth is vanishing and transitory, and old age and death will speedily come, against which every wise man will take care to lay in solid provisions and comforts."
     },
     {
       "chapter": 12,

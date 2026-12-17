@@ -4,6 +4,12 @@
   "testament": "OT",
   "header": "THE BOOK OF JONAH",
   "intro": "PROBABLY Jonah himself was the penman of this book. In 2 Kings xiv, 25, we find, that he was of Gath-hepher in Galilee, a city that belongs to the tribe of Zebulon. We find also, that he was a messenger of mercy to Israel in the reign of Jeroboam the second. We have here a remarkable instance of God's mercy, toward repenting sinners. And in Jonah we have a most remarkable type, of our Lord's burial and resurrection.",
+  "synopses": {
+    "1": "Jonah disobeys the command of God, ver. 1-3. Is arrested by a storm, ver. 4-6. Discovered to be the cause of the storm, ver. 7-10. Cast into the sea and swallowed by a fish, ver. 11-17.",
+    "2": "Jonah's prayer and deliverance.",
+    "3": "Jonah's mission renewed and executed, ver. 1-4. The humiliation and reformation of the Ninevites, ver. 5-9. Their sentence revoked, ver. 10.",
+    "4": "Jonah repines at God's mercy, ver. 1-3. Is reproved, ver. 4. His discontent at the withering of the gourd, ver. 5-9. God improves it for his conviction, ver. 10, 11."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -80,7 +86,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "A great fish",
-      "comment": "The Hebrew word is, numbered, has appointed him for Jonah's receiver and deliverer. God has the command of all his creatures, and can make any of them serve his designs of mercy to his people. Jonah's prayer and deliverance."
+      "comment": "The Hebrew word is, numbered, has appointed him for Jonah's receiver and deliverer. God has the command of all his creatures, and can make any of them serve his designs of mercy to his people."
     },
     {
       "chapter": 2,
@@ -136,7 +142,7 @@
       "verse_start": 10,
       "verse_end": 10,
       "lemma": "Spake",
-      "comment": "Though fishes understand not as man, yet they have ears to hear their Creator. Jonah's mission renewed and executed, ver. 1-4. The humiliation and reformation of the Ninevites, ver. 5-9. Their sentence revoked, ver. 10."
+      "comment": "Though fishes understand not as man, yet they have ears to hear their Creator."
     },
     {
       "chapter": 3,
@@ -178,7 +184,7 @@
       "verse_start": 8,
       "verse_end": 8,
       "lemma": "And beast",
-      "comment": "Their horses and camels, both which they adorned with rich and costly clothing, they must now in testimony of an hearty repentance, clothe with sackcloth; the clothing of beasts must witness for men. The violence - Oppression and rapine. In their hands - Which are practiced by them. Jonah repines at God's mercy, ver. 1-3. Is reproved, ver. 4. His discontent at the withering of the gourd, ver. 5-9. God improves it for his conviction, ver. 10, 11."
+      "comment": "Their horses and camels, both which they adorned with rich and costly clothing, they must now in testimony of an hearty repentance, clothe with sackcloth; the clothing of beasts must witness for men. The violence - Oppression and rapine. In their hands - Which are practiced by them."
     },
     {
       "chapter": 4,

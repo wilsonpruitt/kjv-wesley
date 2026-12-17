@@ -4,6 +4,21 @@
   "testament": "OT",
   "header": "THE BOOK OF NEHEMIAH",
   "intro": "NEHEMIAH.\n\nTHIS book continues the history of the children of the captivity, the Jews lately returned out of Babylon. We have a full account of Nehemiah's labours for them, in these his commentaries: wherein he records not only the works of his hands, but the very workings of his heart, inserting many devout reflections and ejaculations, which are peculiar to his writing. Twelve years he was the tirshatha, or governor of Judea, under the same Artaxerxes that gave Ezra his commission. This book relates his concern for Jerusalem and commission to go thither, chap. 1, 2. His building the wall of Jerusalem, notwithstanding much opposition, chap. 3, 4. His redressing the grievances of the people, chap. 5. His finishing the wall, chap. 6. The account he took of the people, chap. 7. His calling the people to read the law, fast and pray, and renew their covenant, chap. 8-10. He peoples Jerusalem and settles the tribe of Levi, chap. 11, 12. He reforms divers abuses, chap. 13. This was the last historical book that was written, as Malachi, the last prophetical book of the old testament.",
+  "synopses": {
+    "1": "Nehemiah is informed of the deplorable state of the Jews at Jerusalem, ver. 1-3. He fasts and prays, ver. 4-11",
+    "2": "Artaxerxes sends Nehemiah to Jerusalem, with a commission to build the wall, ver. 1-8. He comes thither, to the grief of his enemies, ver. 9-11. He secretly views the ruins of it, ver. 12-16. He informs the rulers of his commission, ver. 17, 18. Answers them that derided him, ver. 19, 20.",
+    "3": "The names of those who presided over the builders, and the parts which each company built, ver. 1-32.",
+    "4": "The enemies scoff, but Nehemiah prays, and continues the work, ver. 1-6. To frustrate their design, he prays and sets a guard, ver. 7-13. He encourages the workmen, and directs them how to proceed, ver. 14-18. His farther directions, ver. 19-23.",
+    "5": "The poor complain of being oppressed by the rich, ver. 1-5. Nehemiah removes the oppression, ver. 6-13. He sets an example of compassion on the poor, ver. 14-19.",
+    "6": "Nehemiah's answer to his enemies, courting him to an interview, ver. 1-4. To their charge of rebellion, ver. 5-9. To Shemaiah's false prophecy, ver. 10-14. Notwithstanding the treachery of some of the nobles, the work is finished, ver. 15-19",
+    "7": "Nehemiah appoints persons to keep the city, ver. 1-4. Reviews the people, ver. 5-7.",
+    "8": "The solemn reading and expounding of the law, ver. 1-8. The joy of the people, ver. 9-12. The keeping of the feast of tabernacles, ver. 13-18.",
+    "9": "The people keep a solemn fast, ver. 1-3. The Levites bless God for his goodness to them and their fathers, ver. 4-8. In Egypt and in their journey out of it, ver. 9-12. On Mount Sinai, ver. 13, 14. And their journey toward Canaan, ver. 15-18. In the wilderness, ver. 19-21. In driving out the Canaanites, ver. 22-26. In hearing their prayer when in trouble, ver. 27-31. They confess their sin, ver. 32-37. And seal a covenant with God, ver. 38.",
+    "10": "The names of those who set their seal to the covenant, ver. 1- 27. An account of those who consented thereto, ver. 28-31. They engage to adhere to the temple service, ver. 32-39.",
+    "11": "The rulers and men drawn by lot dwell at Jerusalem, ver. 1, 2. Their names, numbers and families, ver. 3-19. The cities and villages that were peopled by the rest, ver. 20-36.",
+    "12": "The chief of the priests and Levites that came up with Zerubbabel, ver. 1-9. The succession of the chief-priests, ver. 10- 21. The eminent Levites, ver. 22-26. The wall dedicated, ver. 27- 43. The offices of the priests and Levites settled, ver. 44-47.",
+    "13": "The Israelites are separated from the mixt multitude, ver. 1-3. Nehemiah cleansed the chambers of the temple, ver. 4-9. He recovers and secures the portion of the priests and Levites, ver. 10-14. Contends with the nobles concerning the sabbath, and takes care for the due observance of it, ver. 15-22. Restrains them from marrying strange wives, ver. 23-31."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -38,7 +53,7 @@
       "verse_start": 11,
       "verse_end": 11,
       "lemma": "To fear thy name",
-      "comment": "Those who truly desire to fear his name, shall be graciously accepted of God. This man - The king: who is but a man and therefore his heart is wholly at thy disposal. favour with men is then comfortable, when we see it springing from the mercy of God. Cup-bearer - Whereby I had opportunity to speak to him, and some favour with him. Artaxerxes sends Nehemiah to Jerusalem, with a commission to build the wall, ver. 1-8. He comes thither, to the grief of his enemies, ver. 9-11. He secretly views the ruins of it, ver. 12-16. He informs the rulers of his commission, ver. 17, 18. Answers them that derided him, ver. 19, 20."
+      "comment": "Those who truly desire to fear his name, shall be graciously accepted of God. This man - The king: who is but a man and therefore his heart is wholly at thy disposal. favour with men is then comfortable, when we see it springing from the mercy of God. Cup-bearer - Whereby I had opportunity to speak to him, and some favour with him."
     },
     {
       "chapter": 2,
@@ -129,7 +144,7 @@
       "verse_start": 20,
       "verse_end": 20,
       "lemma": "No portion",
-      "comment": "You have no authority over us, nor interest in our church and state, but are aliens from the common-wealth of Israel. Memorial - No testimony, or monument, either of your relation to us by birth or religion, or of your kindness to us, or to this place. The names of those who presided over the builders, and the parts which each company built, ver. 1-32."
+      "comment": "You have no authority over us, nor interest in our church and state, but are aliens from the common-wealth of Israel. Memorial - No testimony, or monument, either of your relation to us by birth or religion, or of your kindness to us, or to this place."
     },
     {
       "chapter": 3,
@@ -213,7 +228,7 @@
       "verse_start": 30,
       "verse_end": 30,
       "lemma": "The sixth son of Zalaph",
-      "comment": "It seems, his five elder brethren, laid not their hands to the work. But in doing that which is good, we need not stay to see our betters go before us. The enemies scoff, but Nehemiah prays, and continues the work, ver. 1-6. To frustrate their design, he prays and sets a guard, ver. 7-13. He encourages the workmen, and directs them how to proceed, ver. 14-18. His farther directions, ver. 19-23."
+      "comment": "It seems, his five elder brethren, laid not their hands to the work. But in doing that which is good, we need not stay to see our betters go before us."
     },
     {
       "chapter": 4,
@@ -297,7 +312,7 @@
       "verse_start": 23,
       "verse_end": 23,
       "lemma": "Washing",
-      "comment": "When they were to wash and cleanse themselves from some impurity, which might befall them or their garments. The poor complain of being oppressed by the rich, ver. 1-5. Nehemiah removes the oppression, ver. 6-13. He sets an example of compassion on the poor, ver. 14-19."
+      "comment": "When they were to wash and cleanse themselves from some impurity, which might befall them or their garments."
     },
     {
       "chapter": 5,
@@ -409,7 +424,7 @@
       "verse_start": 19,
       "verse_end": 19,
       "lemma": "According",
-      "comment": "As I have done thy people good for thy sake, so do me good for thine own sake; for thou art pleased, and hast promised graciously to reward us according to our works, and to mete to men the same measure which they meet to others. Nehemiah's answer to his enemies, courting him to an interview, ver. 1-4. To their charge of rebellion, ver. 5-9. To Shemaiah's false prophecy, ver. 10-14. Notwithstanding the treachery of some of the nobles, the work is finished, ver. 15-19"
+      "comment": "As I have done thy people good for thy sake, so do me good for thine own sake; for thou art pleased, and hast promised graciously to reward us according to our works, and to mete to men the same measure which they meet to others."
     },
     {
       "chapter": 6,
@@ -486,7 +501,7 @@
       "verse_start": 15,
       "verse_end": 15,
       "lemma": "Elul",
-      "comment": "Answering part to our August, and part to September. Nehemiah appoints persons to keep the city, ver. 1-4. Reviews the people, ver. 5-7."
+      "comment": "Answering part to our August, and part to September."
     },
     {
       "chapter": 7,
@@ -507,7 +522,7 @@
       "verse_start": 7,
       "verse_end": 7,
       "lemma": "Tirshatha",
-      "comment": "Nehemiah. So it is no wonder that the number of the monies, and other things here contributed, differ from that Ezra ii, 68, 69, because this is another collection. The solemn reading and expounding of the law, ver. 1-8. The joy of the people, ver. 9-12. The keeping of the feast of tabernacles, ver. 13-18."
+      "comment": "Nehemiah. So it is no wonder that the number of the monies, and other things here contributed, differ from that Ezra ii, 68, 69, because this is another collection."
     },
     {
       "chapter": 8,
@@ -563,7 +578,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "Done so",
-      "comment": "So, as to the manner and circumstances. They never kept this feast so joyfully, having not only the same causes of rejoicing which they formerly had, but special causes to increase their joy; they never kept it so solemnly and religiously: for whereas at other times, only the first and last day of that feast were celebrated with an holy convocation, now there was an holy convocation, and the people assembled, and attended upon the reading of the law, every day of this feast. The people keep a solemn fast, ver. 1-3. The Levites bless God for his goodness to them and their fathers, ver. 4-8. In Egypt and in their journey out of it, ver. 9-12. On Mount Sinai, ver. 13, 14. And their journey toward Canaan, ver. 15-18. In the wilderness, ver. 19-21. In driving out the Canaanites, ver. 22-26. In hearing their prayer when in trouble, ver. 27-31. They confess their sin, ver. 32-37. And seal a covenant with God, ver. 38."
+      "comment": "So, as to the manner and circumstances. They never kept this feast so joyfully, having not only the same causes of rejoicing which they formerly had, but special causes to increase their joy; they never kept it so solemnly and religiously: for whereas at other times, only the first and last day of that feast were celebrated with an holy convocation, now there was an holy convocation, and the people assembled, and attended upon the reading of the law, every day of this feast."
     },
     {
       "chapter": 9,
@@ -640,7 +655,7 @@
       "verse_start": 38,
       "verse_end": 38,
       "lemma": "Sure covenant, &c.",
-      "comment": "It was sealed and left upon record, that it might be a witness against them, if they dealt deceitfully. The names of those who set their seal to the covenant, ver. 1- 27. An account of those who consented thereto, ver. 28-31. They engage to adhere to the temple service, ver. 32-39."
+      "comment": "It was sealed and left upon record, that it might be a witness against them, if they dealt deceitfully."
     },
     {
       "chapter": 10,
@@ -661,7 +676,7 @@
       "verse_start": 31,
       "verse_end": 31,
       "lemma": "People of the land",
-      "comment": "The Heathens. On the sabbath - They that covenant to keep all the commandments of God, must particularly covenant to keep the sabbath holy. For the profanation of this is a sure inlet to all manner of profaneness. The rulers and men drawn by lot dwell at Jerusalem, ver. 1, 2. Their names, numbers and families, ver. 3-19. The cities and villages that were peopled by the rest, ver. 20-36."
+      "comment": "The Heathens. On the sabbath - They that covenant to keep all the commandments of God, must particularly covenant to keep the sabbath holy. For the profanation of this is a sure inlet to all manner of profaneness."
     },
     {
       "chapter": 11,
@@ -724,7 +739,7 @@
       "verse_start": 36,
       "verse_end": 36,
       "lemma": "Divisions",
-      "comment": "Or, for the Levites (those who were not settled in Jerusalem) there were divisions, places appointed for them, and distributed among them. Thus were they settled free and easy, tho' few and poor. And they might have been happy, but for that general lukewarmness, with which they are charged by the prophet Malachi, who prophesied about this time and in whom prophecy ceased for some ages, 'till it revived in the great prophet. The chief of the priests and Levites that came up with Zerubbabel, ver. 1-9. The succession of the chief-priests, ver. 10- 21. The eminent Levites, ver. 22-26. The wall dedicated, ver. 27- 43. The offices of the priests and Levites settled, ver. 44-47."
+      "comment": "Or, for the Levites (those who were not settled in Jerusalem) there were divisions, places appointed for them, and distributed among them. Thus were they settled free and easy, tho' few and poor. And they might have been happy, but for that general lukewarmness, with which they are charged by the prophet Malachi, who prophesied about this time and in whom prophecy ceased for some ages, 'till it revived in the great prophet."
     },
     {
       "chapter": 12,
@@ -815,7 +830,7 @@
       "verse_start": 47,
       "verse_end": 47,
       "lemma": "Sanctified",
-      "comment": "They set apart the first-fruits and tithes from their own share, and devoted them to the use of the Levites. And so did the Levites by the tithe of the tithes. Thus they all conscientiously paid their dues, and did not profane those things which God had sanctified, nor take them into their own common use. When what is contributed for the support of religion, is given with an eye to God, it is sanctified, and will cause the blessing to rest upon the house, and all that is therein. The Israelites are separated from the mixt multitude, ver. 1-3. Nehemiah cleansed the chambers of the temple, ver. 4-9. He recovers and secures the portion of the priests and Levites, ver. 10-14. Contends with the nobles concerning the sabbath, and takes care for the due observance of it, ver. 15-22. Restrains them from marrying strange wives, ver. 23-31."
+      "comment": "They set apart the first-fruits and tithes from their own share, and devoted them to the use of the Levites. And so did the Levites by the tithe of the tithes. Thus they all conscientiously paid their dues, and did not profane those things which God had sanctified, nor take them into their own common use. When what is contributed for the support of religion, is given with an eye to God, it is sanctified, and will cause the blessing to rest upon the house, and all that is therein."
     },
     {
       "chapter": 13,

@@ -137,6 +137,12 @@ class Book:
     header: str
     intro: str = ""
     notes: list[Note] = field(default_factory=list)
+    synopses: dict[int, str] = field(default_factory=dict)
+
+
+def is_note_leader(payload: str) -> bool:
+    """A numbered paragraph with a " - " lemma split. Outlines never have one."""
+    return RE_VERSE.match(payload) is not None and " - " in payload
 
 
 def iter_paragraphs(lines: list[str]):
@@ -256,7 +262,30 @@ def parse_file(path: Path) -> tuple[list[Book], dict[str, str]]:
     in_preface = False
     preface_buf: list[str] = []
 
+    # Source layout: book intro | ruler | CHAPTER | ruler | synopsis | ruler |
+    # verse notes. Numbered lines in intros and synopses are outlines, not
+    # verses. Some rulers and chapter headings are missing (Lev 1, Gen 5,
+    # Obadiah), so a " - " verse note also ends an intro or a synopsis.
+    intro_rulers = 0
+    syn_buf: list[str] | None = None  # open synopsis block
+    after_heading = False
+
     for lineno, kind, payload in iter_paragraphs(raw):
+        if syn_buf is not None:
+            if kind == "para" and not is_note_leader(payload):
+                syn_buf.append(payload)
+                continue
+            if syn_buf:
+                current.synopses[current_chapter] = "\n\n".join(syn_buf)
+            syn_buf = None
+            if kind == "ruler":
+                continue
+        if after_heading:
+            after_heading = False
+            if kind == "ruler":
+                syn_buf = []
+                continue
+
         if kind == "book":
             if current is not None:
                 if intro_buf:
@@ -276,6 +305,7 @@ def parse_file(path: Path) -> tuple[list[Book], dict[str, str]]:
             in_preface = False
             preface_buf = []
             current = Book(slug=slug, name=name, testament=test, header=header)
+            intro_rulers = 0
             current_chapter = None
             in_intro = True
             intro_buf = []
@@ -312,10 +342,18 @@ def parse_file(path: Path) -> tuple[list[Book], dict[str, str]]:
             in_intro = False
             max_verse_in_chapter = 0
             in_sublist = False
+            after_heading = True
             continue
 
         if kind == "ruler":
+            intro_rulers += 1
             continue
+
+        if in_intro:
+            if intro_rulers < 2 or not is_note_leader(payload):
+                intro_buf.append(payload)
+                continue
+            in_intro = False
 
         # kind == "para"
         note = parse_verse_para(payload)
@@ -369,6 +407,7 @@ def write_output(books: list[Book]) -> None:
             "testament": b.testament,
             "header": b.header,
             "intro": b.intro,
+            "synopses": b.synopses,
             "notes": [asdict(n) for n in b.notes],
         }
         (OUT_DIR / f"{b.slug}.json").write_text(

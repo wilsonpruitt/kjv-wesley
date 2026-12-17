@@ -4,6 +4,12 @@
   "testament": "OT",
   "header": "THE BOOK OF MALACHI",
   "intro": "THO' Malachi be the last of the prophets, and in him prophecy ceased: yet the spirit of prophecy shines as clear, as strong, as bright, in him, as in any that went before. The Jews call him the seal of prophecy, because in him the succession of prophets came to a period: God wisely ordering, that prophecy should cease, some ages before the Messiah came, that he might appear the more conspicuous, and be the more welcome. Haggai and Zechariah were sent to reprove the people, for delaying to build the temple: Malachi to reprove them for their neglect of it, now it was built, and for their profanation of the temple-service. And the sins he reproves, are those complained of by Nehemiah, with whom he is supposed to have been cotemporary. And now prophecy was to cease, he speaks more clearly of the Messiah, than any other of the prophets had done.",
+  "synopses": {
+    "1": "The prophet reproves the Jews for their ingratitude to God, ver. 1-5. For their neglect of his institutions, ver. 6-14.",
+    "2": "The priests reproved for profaning the holy things of God, ver. 1-9. The priests and people for various abuses with regard to marriage, ver. 10-17.",
+    "3": "A promise of the coming of the Messiah, and of his fore- runner, ver. 1-6. A reproof of the Jews, and charge to amend, ver. 7-12. A description of the wicked, ver. 13-15. And of the righteous, ver. 16-18.",
+    "4": "The approaching misery of the wicked, and happiness of the righteous, ver. 1-3. A direction to keep to the law, and to expect Elijah, that is, John the Baptist, the fore-runner of the Messiah, ver. 4-6."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -80,7 +86,7 @@
       "verse_start": 14,
       "verse_end": 14,
       "lemma": "The deceiver",
-      "comment": "The hypocrite that would seem to offer a sacrifice of the best, but puts God off with the worst. A male - A perfect male, such as God requireth. The priests reproved for profaning the holy things of God, ver. 1-9. The priests and people for various abuses with regard to marriage, ver. 10-17."
+      "comment": "The hypocrite that would seem to offer a sacrifice of the best, but puts God off with the worst. A male - A perfect male, such as God requireth."
     },
     {
       "chapter": 2,
@@ -192,7 +198,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "Your words",
-      "comment": "Your perverse reasoning, and impious quarrellings against God. Is good - This wicked inference they drew, from their prosperity in the world. He delighteth in them - As appears (say these atheists) by his prospering them. Where is the God of judgment - If he is there, judging and governing the world, why does he not punish these men? A promise of the coming of the Messiah, and of his fore- runner, ver. 1-6. A reproof of the Jews, and charge to amend, ver. 7-12. A description of the wicked, ver. 13-15. And of the righteous, ver. 16-18."
+      "comment": "Your perverse reasoning, and impious quarrellings against God. Is good - This wicked inference they drew, from their prosperity in the world. He delighteth in them - As appears (say these atheists) by his prospering them. Where is the God of judgment - If he is there, judging and governing the world, why does he not punish these men?"
     },
     {
       "chapter": 3,
@@ -297,7 +303,7 @@
       "verse_start": 18,
       "verse_end": 18,
       "lemma": "Ye",
-      "comment": "Ye contemners of God and religion, return to your reason, forced by the convincing power of God's judgments. Discern - Clearly see the happiness of the righteous, and your own misery, who perish in your wickedness. The approaching misery of the wicked, and happiness of the righteous, ver. 1-3. A direction to keep to the law, and to expect Elijah, that is, John the Baptist, the fore-runner of the Messiah, ver. 4-6."
+      "comment": "Ye contemners of God and religion, return to your reason, forced by the convincing power of God's judgments. Discern - Clearly see the happiness of the righteous, and your own misery, who perish in your wickedness."
     },
     {
       "chapter": 4,

@@ -4,6 +4,11 @@
   "testament": "OT",
   "header": "THE BOOK OF ZEPHANIAH",
   "intro": "ZEPHANIAH was the last of the minor prophets, before the captivity. He foretells the captivity of Judah by the Chaldeans, sets their sins in order before them, calls them to repentance, threatens the neighbour-nations, and gives encouraging promises of their return.",
+  "synopses": {
+    "1": "The title of the book, ver. 1. The destruction of Judah foretold, ver. 2-4. A charge against them for their sins, ver. 5-9. A description of the day of the Lord, ver. 10-18.",
+    "2": "An exhortation to repentance, ver. 1-3. A denunciation of the judgments of God against the Philistines, ver. 4-7. The Moabites and Ammonites, ver. 8-11. The Arabians and Assyrians, ver. 12- 15.",
+    "3": "Jerusalem threatened for her wickedness, ver. 1-7. A promise of a glorious reformation, ver. 8-13. And deliverance consequent upon it, ver. 14-20."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -94,7 +99,7 @@
       "verse_start": 18,
       "verse_end": 18,
       "lemma": "In the land",
-      "comment": "Therefore let not sinners be laid asleep by the patience of God; for when the measure of their iniquity is full, his justice will both overtake and overcome them, will make quick and thorough work. An exhortation to repentance, ver. 1-3. A denunciation of the judgments of God against the Philistines, ver. 4-7. The Moabites and Ammonites, ver. 8-11. The Arabians and Assyrians, ver. 12- 15."
+      "comment": "Therefore let not sinners be laid asleep by the patience of God; for when the measure of their iniquity is full, his justice will both overtake and overcome them, will make quick and thorough work."
     },
     {
       "chapter": 2,
@@ -192,7 +197,7 @@
       "verse_start": 15,
       "verse_end": 15,
       "lemma": "This",
-      "comment": "So the prophet triumphs over her. There is none - None like me, or that can contend with me. Jerusalem threatened for her wickedness, ver. 1-7. A promise of a glorious reformation, ver. 8-13. And deliverance consequent upon it, ver. 14-20."
+      "comment": "So the prophet triumphs over her. There is none - None like me, or that can contend with me."
     },
     {
       "chapter": 3,

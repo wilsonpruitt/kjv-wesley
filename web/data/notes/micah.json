@@ -3,22 +3,17 @@
   "name": "Micah",
   "testament": "OT",
   "header": "THE BOOK OF MICAH",
-  "intro": "MICAH was cotemporary with Isaiah, and began to prophesy a little after him. What we find here in writing, is an abstract of what he preached, during the reign of three kings. The scope of all is,",
+  "intro": "MICAH was cotemporary with Isaiah, and began to prophesy a little after him. What we find here in writing, is an abstract of what he preached, during the reign of three kings. The scope of all is,\n\n1. To convince Israel and Judah of their sins, and of the judgments of God ready to break in upon them;\n\n2. To comfort the righteous with promises of mercy and deliverance, especially with an assurance of the coming of the Messiah.",
+  "synopses": {
+    "1": "The title and preface, ver. 1, 2. Warning of desolating judgments at hand, ver. 3-7, The prophet's sorrow, and the general sorrow for them, ver. 8-16.",
+    "2": "The sins of Israel and the judgments hanging over them, ver. 1- 11. Gracious promises of comfort, ver. 12, 13.",
+    "3": "The prophet reproves oppressing princes, ver. 1-4. And false prophets, ver. 5-7. And threatens both, ver. 8-12.",
+    "4": "The prosperity of the church, ver. 1-10. Her enemies shall be destroyed, ver. 11-13.",
+    "5": "The troubles of Israel, ver. 1. The birth and advancement of the Messiah, ver. 2-4. His protection of his people, and victory over their enemies, ver. 5, 6. The increase of the church and destruction of her enemies, ver. 7-15.",
+    "6": "God charges his people with ingratitude, ver. 1-5. The way to please God, ver. 6-8. He sets their sins in order before them, ver. 9-15.",
+    "7": "The total corruption of the people, ver. 1-6. Those who fear God are to take courage, to be patient, to expect long trouble, ver. 7-13. And to encourage themselves with God's promises, and faithfulness, and the future downfall of their enemies, ver. 14-20."
+  },
   "notes": [
-    {
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "lemma": "",
-      "comment": "To convince Israel and Judah of their sins, and of the judgments of God ready to break in upon them;"
-    },
-    {
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "lemma": "",
-      "comment": "To comfort the righteous with promises of mercy and deliverance, especially with an assurance of the coming of the Messiah. The title and preface, ver. 1, 2. Warning of desolating judgments at hand, ver. 3-7, The prophet's sorrow, and the general sorrow for them, ver. 8-16."
-    },
     {
       "chapter": 1,
       "verse_start": 1,
@@ -129,7 +124,7 @@
       "verse_start": 16,
       "verse_end": 16,
       "lemma": "Thee",
-      "comment": "O Judea and Israel, tear off thy hair. Shave what thou canst not tear off. For thy children - For the loss of them, some being slain, others starved, or swept away with pestilence, and the residue carried captive. As the eagle - One species of which is entirely bald. The sins of Israel and the judgments hanging over them, ver. 1- 11. Gracious promises of comfort, ver. 12, 13."
+      "comment": "O Judea and Israel, tear off thy hair. Shave what thou canst not tear off. For thy children - For the loss of them, some being slain, others starved, or swept away with pestilence, and the residue carried captive. As the eagle - One species of which is entirely bald."
     },
     {
       "chapter": 2,
@@ -220,7 +215,7 @@
       "verse_start": 13,
       "verse_end": 13,
       "lemma": "The breaker",
-      "comment": "To break down all opposition. The gate - The door of escape out of their captivity. No cities so strong, which the Assyrians shall not take and possess, and enter in through the gates. The Lord - Even Jehovah, as he was at the head of Israel, when he brought them out of Egypt. The prophet reproves oppressing princes, ver. 1-4. And false prophets, ver. 5-7. And threatens both, ver. 8-12."
+      "comment": "To break down all opposition. The gate - The door of escape out of their captivity. No cities so strong, which the Assyrians shall not take and possess, and enter in through the gates. The Lord - Even Jehovah, as he was at the head of Israel, when he brought them out of Egypt."
     },
     {
       "chapter": 3,
@@ -297,7 +292,7 @@
       "verse_start": 12,
       "verse_end": 12,
       "lemma": "For your sake",
-      "comment": "Because of your sins. The mountain - The mountain, on which the temple stood. This is that passage, which is quoted, Jer. xxvi, 18, which Hezekiah and his princes took well: yea, they repented and so the execution of it did not come in their days. The prosperity of the church, ver. 1-10. Her enemies shall be destroyed, ver. 11-13."
+      "comment": "Because of your sins. The mountain - The mountain, on which the temple stood. This is that passage, which is quoted, Jer. xxvi, 18, which Hezekiah and his princes took well: yea, they repented and so the execution of it did not come in their days."
     },
     {
       "chapter": 4,
@@ -388,7 +383,7 @@
       "verse_start": 13,
       "verse_end": 13,
       "lemma": "And thresh",
-      "comment": "The future strength of the church employed in subduing her enemies, is here foretold. Iron - This expresses the strength of the church firm as iron, to beat down her enemies. Brass - By this figurative speech, is the strength of Zion expressed, treading underfoot, and breaking the power of her enemies in pieces. And I - I, the church. Their gain - The spoils of my conquered enemies. The troubles of Israel, ver. 1. The birth and advancement of the Messiah, ver. 2-4. His protection of his people, and victory over their enemies, ver. 5, 6. The increase of the church and destruction of her enemies, ver. 7-15."
+      "comment": "The future strength of the church employed in subduing her enemies, is here foretold. Iron - This expresses the strength of the church firm as iron, to beat down her enemies. Brass - By this figurative speech, is the strength of Zion expressed, treading underfoot, and breaking the power of her enemies in pieces. And I - I, the church. Their gain - The spoils of my conquered enemies."
     },
     {
       "chapter": 5,
@@ -493,7 +488,7 @@
       "verse_start": 15,
       "verse_end": 15,
       "lemma": "Have not heard",
-      "comment": "In an unprecedented manner. Christ will give his Son either the hearts or necks of his enemies, and make them either his friends or his footstool. God charges his people with ingratitude, ver. 1-5. The way to please God, ver. 6-8. He sets their sins in order before them, ver. 9-15."
+      "comment": "In an unprecedented manner. Christ will give his Son either the hearts or necks of his enemies, and make them either his friends or his footstool."
     },
     {
       "chapter": 6,
@@ -605,7 +600,7 @@
       "verse_start": 16,
       "verse_end": 16,
       "lemma": "The statutes",
-      "comment": "The idolatrous worship was set up by Omri in the royal city. Ye - O house of Israel. That I should make thee - This will be the event. Thereof - Of the land. The reproach - The reproach threatened in the law, if my people forsake me. The total corruption of the people, ver. 1-6. Those who fear God are to take courage, to be patient, to expect long trouble, ver. 7-13. And to encourage themselves with God's promises, and faithfulness, and the future downfall of their enemies, ver. 14-20."
+      "comment": "The idolatrous worship was set up by Omri in the royal city. Ye - O house of Israel. That I should make thee - This will be the event. Thereof - Of the land. The reproach - The reproach threatened in the law, if my people forsake me."
     },
     {
       "chapter": 7,

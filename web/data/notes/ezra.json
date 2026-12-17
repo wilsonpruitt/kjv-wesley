@@ -4,6 +4,18 @@
   "testament": "OT",
   "header": "THE BOOK OF EZRA",
   "intro": "THE history of this book is the accomplishment of Jeremiah's prophecy, concerning the return of the Jews out of Babylon, at the end of seventy years, and a type of the accomplishment of the prophecies in the Revelation, touching the deliverance of the Gospel Church from Spiritual Babylon. Ezra preserved the records of that great revolution, and transmitted them to the church in this book. It gives us an account of the Jews return from their captivity, chap. 1, 2. Of the building of the temple, notwithstanding the opposition it met with, chap. 3-6. Of Ezra's coming to Jerusalem, chap. 7, 8. Of his obliging those that had married strange wives to put them away, chap. 9, 10.",
+  "synopses": {
+    "1": "The proclamation of Cyrus, for the release of the Jews, and building of the temple, ver. 1-4. The return of many of them, ver. 5, 6. Orders given for restoring the vessels of the temple, ver. 7- 11.",
+    "2": "The leaders that returned, ver. 1, 2. The people, ver. 3-35 The priests, Levites and retainers to the temple, ver. 36-63. The sum total and their substance, ver. 64-67. Their offerings, ver. 68-70.",
+    "3": "They set up the altar, offer sacrifices thereon, and keep the feasts, ver. 1-6. They contribute, and lay the foundation of the temple, ver. 7-13.",
+    "4": "THE adversaries, not being allowed to build with them, endeavour to hinder the work, ver. 1-5. They falsely accuse them to Artaxerxes, ver. 6-16. Who thereupon orders the work to be stopt, ver. 17-22. It is stopt, ver. 23, 24.",
+    "5": "Zerubbabel encouraged by Haggai and Zechariah, sets the work forward again, ver. 1, 2. Their adversaries oppose them again, ver. 3-5. Write to Darius, ver. 6-17.",
+    "6": "Darius's answer, ver. 1-7. His decree, ver. 8-12. The temple is finished, ver. 13-15. The dedication of it, ver. 16-18. The passover kept, ver. 19-22.",
+    "7": "An account of Ezra and his expedition to Jerusalem, ver. 1-10. The commission which Artaxerxes gave him, ver. 11-26. His thankfulness to God for it, ver. 27, 28.",
+    "8": "The company that went up with Ezra, ver. 1-15. He sends for the Levites, ver. 16-20. Proclaims a fast, ver. 21-23. Delivers the treasure he brought to the priests and Levites, ver. 24-30. Goes on to Jerusalem, ver. 31, 32. The treasure delivered in there, ver. 33, 34. The people offer, ver. 35. The king's commissions delivered to his lieutenants, ver. 36.",
+    "9": "Ezra is troubled at the marriages with strange women, ver. 1-4. His solemn confession to God, ver. 5-15.",
+    "10": "The people mourn, ver. 1. Shechaniah encourages Ezra to put away the strange wives, ver. 2-4. All Israel swear to do it, ver. 5. Ezra, mourning assembles the people, ver. 6-9 They all, on his exhortation, agree to the reformation, ver. 10-14. They perform it, ver. 15-17. The names of them that had married strange wives, ver. 18-44."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -38,7 +50,7 @@
       "verse_start": 8,
       "verse_end": 8,
       "lemma": "Sheshbazzar",
-      "comment": "Zerubbabel; the Chaldeans called him Sheshbazzar, that is, Joy in tribulation, but among his own people he was called Zerubbabel, a stranger in Babylon. So he looked upon himself, tho' (Josephus says) he was captain of the life- guard. The leaders that returned, ver. 1, 2. The people, ver. 3-35 The priests, Levites and retainers to the temple, ver. 36-63. The sum total and their substance, ver. 64-67. Their offerings, ver. 68-70."
+      "comment": "Zerubbabel; the Chaldeans called him Sheshbazzar, that is, Joy in tribulation, but among his own people he was called Zerubbabel, a stranger in Babylon. So he looked upon himself, tho' (Josephus says) he was captain of the life- guard."
     },
     {
       "chapter": 2,
@@ -143,7 +155,7 @@
       "verse_start": 70,
       "verse_end": 70,
       "lemma": "And all Israel in their cities",
-      "comment": "And they dwelt in peace, in perfect harmony, a blessed presage of their settlement, as their discord in the latter times of that state, was of their ruin. They set up the altar, offer sacrifices thereon, and keep the feasts, ver. 1-6. They contribute, and lay the foundation of the temple, ver. 7-13."
+      "comment": "And they dwelt in peace, in perfect harmony, a blessed presage of their settlement, as their discord in the latter times of that state, was of their ruin."
     },
     {
       "chapter": 3,
@@ -213,7 +225,7 @@
       "verse_start": 13,
       "verse_end": 13,
       "lemma": "Could not discern",
-      "comment": "The mixture of sorrow and joy here, is a representation of this world. In heaven all are singing and none sighing; in hell all are wailing, and none rejoicing: but here on earth we can scarce discern the shouts of joy from the noise of the weeping, let us learn to rejoice with them that rejoice, and weep with them that weep. Meantime let us ourselves rejoice as though we rejoiced not, and weep as though we wept not. THE adversaries, not being allowed to build with them, endeavour to hinder the work, ver. 1-5. They falsely accuse them to Artaxerxes, ver. 6-16. Who thereupon orders the work to be stopt, ver. 17-22. It is stopt, ver. 23, 24."
+      "comment": "The mixture of sorrow and joy here, is a representation of this world. In heaven all are singing and none sighing; in hell all are wailing, and none rejoicing: but here on earth we can scarce discern the shouts of joy from the noise of the weeping, let us learn to rejoice with them that rejoice, and weep with them that weep. Meantime let us ourselves rejoice as though we rejoiced not, and weep as though we wept not."
     },
     {
       "chapter": 4,
@@ -283,7 +295,7 @@
       "verse_start": 24,
       "verse_end": 24,
       "lemma": "Darius",
-      "comment": "Darius the son of Hystaspes, successor of Cambyses. Zerubbabel encouraged by Haggai and Zechariah, sets the work forward again, ver. 1, 2. Their adversaries oppose them again, ver. 3-5. Write to Darius, ver. 6-17."
+      "comment": "Darius the son of Hystaspes, successor of Cambyses."
     },
     {
       "chapter": 5,
@@ -325,7 +337,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "Now therefore. &c.",
-      "comment": "If the case had been so fairly stated to Artaxerxes, he would hardly have hindered the work. The people of God could not be persecuted, if they were not belied. Darius's answer, ver. 1-7. His decree, ver. 8-12. The temple is finished, ver. 13-15. The dedication of it, ver. 16-18. The passover kept, ver. 19-22."
+      "comment": "If the case had been so fairly stated to Artaxerxes, he would hardly have hindered the work. The people of God could not be persecuted, if they were not belied."
     },
     {
       "chapter": 6,
@@ -374,7 +386,7 @@
       "verse_start": 22,
       "verse_end": 22,
       "lemma": "Joyful",
-      "comment": "He had given them both cause to rejoice, and hearts to rejoice. God is the fountain whence all the streams of true joy flow. Of Assyria - Of the king of Persia, who was now king of Assyria also, here so called emphatically, to note the great power and goodness of God in turning the hearts of these great monarchs, whose predecessors had been the chief persecutors and oppressors of God's people. An account of Ezra and his expedition to Jerusalem, ver. 1-10. The commission which Artaxerxes gave him, ver. 11-26. His thankfulness to God for it, ver. 27, 28."
+      "comment": "He had given them both cause to rejoice, and hearts to rejoice. God is the fountain whence all the streams of true joy flow. Of Assyria - Of the king of Persia, who was now king of Assyria also, here so called emphatically, to note the great power and goodness of God in turning the hearts of these great monarchs, whose predecessors had been the chief persecutors and oppressors of God's people."
     },
     {
       "chapter": 7,
@@ -444,7 +456,7 @@
       "verse_start": 28,
       "verse_end": 28,
       "lemma": "As the hand, &c.",
-      "comment": "If God gives us his hand, we are bold and chearful: if he withdraws it, we are weak as water. Whatever service we are enabled to do for God and our generation, God must have all the glory of it. The company that went up with Ezra, ver. 1-15. He sends for the Levites, ver. 16-20. Proclaims a fast, ver. 21-23. Delivers the treasure he brought to the priests and Levites, ver. 24-30. Goes on to Jerusalem, ver. 31, 32. The treasure delivered in there, ver. 33, 34. The people offer, ver. 35. The king's commissions delivered to his lieutenants, ver. 36."
+      "comment": "If God gives us his hand, we are bold and chearful: if he withdraws it, we are weak as water. Whatever service we are enabled to do for God and our generation, God must have all the glory of it."
     },
     {
       "chapter": 8,
@@ -493,7 +505,7 @@
       "verse_start": 35,
       "verse_end": 35,
       "lemma": "Sin offering",
-      "comment": "For it is the atonement that secures every mercy to us, which will not be truly comfortable, unless iniquity be taken away, and our peace made with God. They offer twelve bullocks, twelve he-goats, and ninety six rams, (eight times twelve) signifying the union of the two kingdoms. They did not any longer go two tribes one way, and ten tribes another; but all the twelve met by their representatives at the same altar. Ezra is troubled at the marriages with strange women, ver. 1-4. His solemn confession to God, ver. 5-15."
+      "comment": "For it is the atonement that secures every mercy to us, which will not be truly comfortable, unless iniquity be taken away, and our peace made with God. They offer twelve bullocks, twelve he-goats, and ninety six rams, (eight times twelve) signifying the union of the two kingdoms. They did not any longer go two tribes one way, and ten tribes another; but all the twelve met by their representatives at the same altar."
     },
     {
       "chapter": 9,
@@ -563,7 +575,7 @@
       "verse_start": 15,
       "verse_end": 15,
       "lemma": "We are",
-      "comment": "We are here in thy presence, and so are all our sins; we are arraigning ourselves before thy tribunal, acknowledging thee to be just, if thou destroy us. Before thee - In judgment, as that word is often used, we must needs fall and perish at thy presence. The people mourn, ver. 1. Shechaniah encourages Ezra to put away the strange wives, ver. 2-4. All Israel swear to do it, ver. 5. Ezra, mourning assembles the people, ver. 6-9 They all, on his exhortation, agree to the reformation, ver. 10-14. They perform it, ver. 15-17. The names of them that had married strange wives, ver. 18-44."
+      "comment": "We are here in thy presence, and so are all our sins; we are arraigning ourselves before thy tribunal, acknowledging thee to be just, if thou destroy us. Before thee - In judgment, as that word is often used, we must needs fall and perish at thy presence."
     },
     {
       "chapter": 10,

@@ -21,6 +21,8 @@ export type WesleyBook = {
   header: string;
   intro: string;
   notes: WesleyNote[];
+  /** Wesley's chapter summaries, keyed by chapter number. */
+  synopses?: Record<string, string>;
 };
 
 export type BookManifestEntry = {

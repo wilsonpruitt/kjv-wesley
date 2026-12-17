@@ -4,6 +4,17 @@
   "testament": "OT",
   "header": "THE BOOK OF AMOS",
   "intro": "AMOS was cotemporary with Hosea, Joel and Isaiah, and prophesied a little sooner than Isaiah. His name signifies a burden; in allusion to which we may say, that his word was the burden of the LORD. His style is frequently concise and sententious, which makes it somewhat obscure. He brings many reproofs, allusions and arguments from his country-employment. But they are fitted with admirable skill, and beautified with an inimitable eloquence. He begins with threatenings against the neighbouring nations, chap. 1, 2. Then calls Israel to account, for their idolatry, ingratitude and incorrigibleness, chap. 3, 4. He calls them to repentance, chap. 5. Foretells the tribulations that were coming upon them, chap. 6. Some particular judgments, chap. 7. And after other reproofs and threatenings, chap. 8, 9. concludes with a promise of the Messiah, chap. 10.",
+  "synopses": {
+    "1": "The general title and scope of this prophecy, ver. 1, 2. God's controversy with Syria, ver. 3-5. Palestine, ver. 6-8. Tyre, ver. 9, 10. Edom, ver. 11, 12. And Ammon, ver. 13-15.",
+    "2": "God's controversy with Moab, ver. 1-3. With Judah, ver. 4, 5. And with Israel, ver. 6-8. The aggravations of their sins, ver. 9-12. God complains of them, and threatens their ruin, ver. 13-16.",
+    "3": "Judgments denounced against Israel, ver. 1-8. Which cannot be prevented, unless they repent, ver. 9-15.",
+    "4": "Oppressors threatened, ver. 1-3. Idolaters given up, ver. 4, 5. The incorrigibleness of Israel, ver. 6-11. They are still invited to repent, ver. 12, 13.",
+    "5": "The deplorable condition of Israel, ver. 1-3. An exhortation to seek God, ver. 4-15. Judgments denounced, ver. 16-20. Notwithstanding their outward services, ver. 21-27.",
+    "6": "The security of Israel and Judah, ver. 1-6. Their punishment, ver. 7-14.",
+    "7": "Threatened judgments turned aside by the prayer of Amos, ver. 1-6. Yet at length they are sentenced to utter ruin, ver. 7-9. Amaziah accuses Amos, ver. 10-13. Amos justifies himself and denounces the judgment of God against Amaziah, ver. 14-17.",
+    "8": "The vision of a basket of summer fruit, ver. 1-3. The destruction of the oppressors foretold, ver. 4-10. And a famine of the word of God, ver. 11-14.",
+    "9": "Judgments are threatened upon all, but the remnant, ver. 1-10. Mercy is promised, ver. 11-14."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -94,7 +105,7 @@
       "verse_start": 14,
       "verse_end": 14,
       "lemma": "With a tempest",
-      "comment": "With irresistible force, and surprising swiftness. God's controversy with Moab, ver. 1-3. With Judah, ver. 4, 5. And with Israel, ver. 6-8. The aggravations of their sins, ver. 9-12. God complains of them, and threatens their ruin, ver. 13-16."
+      "comment": "With irresistible force, and surprising swiftness."
     },
     {
       "chapter": 2,
@@ -178,7 +189,7 @@
       "verse_start": 14,
       "verse_end": 14,
       "lemma": "The swift",
-      "comment": "For their enemies shall be swifter than they. The strong - Natural strength of body shall not deliver. The mighty - The valiant man, the man of the greatest courage. Judgments denounced against Israel, ver. 1-8. Which cannot be prevented, unless they repent, ver. 9-15."
+      "comment": "For their enemies shall be swifter than they. The strong - Natural strength of body shall not deliver. The mighty - The valiant man, the man of the greatest courage."
     },
     {
       "chapter": 3,
@@ -269,7 +280,7 @@
       "verse_start": 15,
       "verse_end": 15,
       "lemma": "The winter-house",
-      "comment": "Which probably was in the chief city, whither the great men retired in the winter. The summer-house - The houses of pleasure, where the nobles and rich men spent the summer time. Of ivory - Beautified with ivory. Oppressors threatened, ver. 1-3. Idolaters given up, ver. 4, 5. The incorrigibleness of Israel, ver. 6-11. They are still invited to repent, ver. 12, 13."
+      "comment": "Which probably was in the chief city, whither the great men retired in the winter. The summer-house - The houses of pleasure, where the nobles and rich men spent the summer time. Of ivory - Beautified with ivory."
     },
     {
       "chapter": 4,
@@ -360,7 +371,7 @@
       "verse_start": 13,
       "verse_end": 13,
       "lemma": "Declareth",
-      "comment": "Knows the thoughts of all men. The God of hosts - Whose sovereign power all creatures obey, and acts for or against us as he willeth. Let us humble ourselves before this God, and give all diligence to make him our God. For happy are the people whose God he is, and who have all this power engaged for them. The deplorable condition of Israel, ver. 1-3. An exhortation to seek God, ver. 4-15. Judgments denounced, ver. 16-20. Notwithstanding their outward services, ver. 21-27."
+      "comment": "Knows the thoughts of all men. The God of hosts - Whose sovereign power all creatures obey, and acts for or against us as he willeth. Let us humble ourselves before this God, and give all diligence to make him our God. For happy are the people whose God he is, and who have all this power engaged for them."
     },
     {
       "chapter": 5,
@@ -528,7 +539,7 @@
       "verse_start": 27,
       "verse_end": 27,
       "lemma": "Therefore",
-      "comment": "For all your idolatry and other sins, in which you have obstinately continued. The security of Israel and Judah, ver. 1-6. Their punishment, ver. 7-14."
+      "comment": "For all your idolatry and other sins, in which you have obstinately continued."
     },
     {
       "chapter": 6,
@@ -626,7 +637,7 @@
       "verse_start": 14,
       "verse_end": 14,
       "lemma": "Hemath",
-      "comment": "A city of Syria, bordering on Israel, northeast. The wilderness - Which is the southwest parts of Canaan. So all your country shall be destroyed. Threatened judgments turned aside by the prayer of Amos, ver. 1-6. Yet at length they are sentenced to utter ruin, ver. 7-9. Amaziah accuses Amos, ver. 10-13. Amos justifies himself and denounces the judgment of God against Amaziah, ver. 14-17."
+      "comment": "A city of Syria, bordering on Israel, northeast. The wilderness - Which is the southwest parts of Canaan. So all your country shall be destroyed."
     },
     {
       "chapter": 7,
@@ -717,7 +728,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "In a polluted land",
-      "comment": "Among the Heathen. Israel - The ten tribes. The vision of a basket of summer fruit, ver. 1-3. The destruction of the oppressors foretold, ver. 4-10. And a famine of the word of God, ver. 11-14."
+      "comment": "Among the Heathen. Israel - The ten tribes."
     },
     {
       "chapter": 8,
@@ -794,7 +805,7 @@
       "verse_start": 14,
       "verse_end": 14,
       "lemma": "They",
-      "comment": "Who sacrifice to and swear by the calves at Daniel and Beth-el. By the sin - Who say the idol at Daniel is the true and living God. The manner - The idol which is worshipped at Beersheba. Judgments are threatened upon all, but the remnant, ver. 1-10. Mercy is promised, ver. 11-14."
+      "comment": "Who sacrifice to and swear by the calves at Daniel and Beth-el. By the sin - Who say the idol at Daniel is the true and living God. The manner - The idol which is worshipped at Beersheba."
     },
     {
       "chapter": 9,

@@ -43,6 +43,8 @@ export default async function ChapterPage({
   const notesByVerse = indexNotesByVerse(wesley.notes, chapter);
   const noteCount = wesley.notes.filter((n) => n.chapter === chapter).length;
 
+  const synopsis = wesley.synopses?.[String(chapter)];
+
   const prevCh = chapter > 1 ? chapter - 1 : null;
   const nextCh = chapter < kjv.chapters.length ? chapter + 1 : null;
 
@@ -75,6 +77,16 @@ export default async function ChapterPage({
           {noteCount} Wesley note{noteCount === 1 ? "" : "s"}
         </p>
       </header>
+
+      {synopsis && (
+        <div className="mb-6 max-w-3xl space-y-1 text-base text-stone-600 leading-relaxed">
+          {synopsis.split(/\n{2,}/).map((p, i) => (
+            <p key={i}>
+              <HighlightedText text={p} />
+            </p>
+          ))}
+        </div>
+      )}
 
       <article className="grid md:grid-cols-2 gap-x-10 gap-y-1">
         {kjvChapter.verses.map((v) => {

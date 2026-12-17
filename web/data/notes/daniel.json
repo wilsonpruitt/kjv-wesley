@@ -4,6 +4,20 @@
   "testament": "OT",
   "header": "THE BOOK OF DANIEL",
   "intro": "Daniel was of the tribe of Judah, and it is thought, of the royal family. Ezekiel, his cotemporary, but much his senior, speaks of him as wise to a proverb, when he upbraids the king of Tyre with his self-conceit, Thou art wiser than Daniel. He likewise names Noah, Daniel, and Job, as having the greatest interest in heaven of any. He lived a long and active life in the courts and councils of some of the greatest monarchs the world ever had. Yet none was more intimately acquainted with the mind of God than he that was a courtier, a statesman, and a man of business. It is generally supposed he lived to be very old, and died at Shushan in Persia. The first chapter of this book, and the three first verses of the second are in Hebrew: and so are the four last chapters. The rest of the book is in the Chaldee: Daniel continues the holy story, from the first taking of Jerusalem by the Chaldean Babel, 'till the last destruction of it by Rome, the mystical Babel.",
+  "synopses": {
+    "1": "Jehoiakim's first captivity, ver. 1, 2. The choice made of Daniel and some other young men, to be brought up for Nebuchadnezzar's service, ver. 3-7. Their preferring pulse before the king's meat, ver. 8-16. Their wonderful improvement, ver. 17- 21.",
+    "2": "In this chapter we have, The perplexity of Nebuchadnezzar thro' his dream which he had forgotten, and which the magicians could not tell him, ver. 1-11. Orders given to destroy all the wise men of Babylon, ver. 12-15. The dream discovered to Daniel, and his thanksgiving, ver. 16-23. His discovery of the dream and the meaning of it to the king, ver. 24-45. The honour put upon Daniel and his companions, ver. 46-49.",
+    "3": "Nebuchadnezzar erects a golden image, and requires all his subjects to worship it, ver. 1-7. He is informed that the Jewish princes refuse to worship it, ver. 8-12. They resolutely persist in their refusal, ver. 13-18. They are cast into the fiery furnace, ver. 19-23. Their preservation and the conviction of the king, ver. 24- 27. The honour which he gave to God, and the favour he shewed to his servants, ver. 28-30.",
+    "4": "The writer of this chapter is Nebuchadnezzar himself. The story of him is given in his own words. Here is the preface, ver. 1- 3. His dream, which puzzled the magicians, ver. 4-18. The interpretation of it by Daniel, ver. 19-27. The accomplishment of it, ver. 28-33. Nebuchadnezzar's recovery and adoration of God, ver. 34-37.",
+    "5": "Belshazzar's profane feast, ver. 1-4. The hand writing on the wall, ver. 5-9. Interpreted and applied by Daniel, ver. 10-29. The accomplishment of it, ver. 30, 31.",
+    "6": "Daniel's preferment, ver. 1-3. Envy against him, ver. 4-5. The decree against prayer, ver. 6-9. Daniel's continuance in prayer notwithstanding, ver. 10. He is informed against and cast into the den of lions, ver. 11-17. His preservation and deliverance, ver. 18- 23. The death of his accusers, ver. 24. The decree of Darius, and prosperity of Daniel, ver. 25-28.",
+    "7": "We come now to the prophetical part of Daniel, in which are many things hard to be understood. In this chapter we have, The vision of the four beasts, ver. 1-8. The vision of God's throne of government and judgment, ver. 9-14. The interpretation of those visions, ver. 15-28.",
+    "8": "This and the following chapters are not writ in Chaldee, but in Hebrew, for the benefit of the Jews. Here is the vision of the ram, and the he-goat, and the little horn, ver. 1-14. The interpretation of it, ver. 15-27",
+    "9": "Daniel's prayer for the restoration of Israel, ver. 1-23. The answer sent him by an angel, ver. 24-27. This is the clearest prophecy of the Messiah in all the Old Testament.",
+    "10": "This chapter and the two next make one entire vision and prophecy, given Daniel about two years after the former. This chapter is introductory: the next has the prophecy itself, and the twelfth chapter, the conclusion of it. In this we have Daniel's solemn humiliation, ver. 1-3. A glorious appearance of the Son of God, ver. 4-9. The encouragement given him to expect a full discovery of future events, ver. 10-25.",
+    "11": "A prediction of the setting up of the Grecian monarchy, ver. 1- 4. Of the affairs of Egypt and Syria, ver. 5-20. The rise and success of Antiochus Epiphanes, ver. 21-29. The mischief he would do to the Jews, ver. 30-43. His fall, ver. 44, 45.",
+    "12": "A promise of deliverance, and of a joyful resurrection, ver. 1- 4. A conference concerning the time of these events, ver. 5-7. An answer to Daniel's enquiry, ver. 8-13."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -80,7 +94,7 @@
       "verse_start": 21,
       "verse_end": 21,
       "lemma": "Continued",
-      "comment": "in the court of Babylon until Cyrus, and then he was in the Persian court, and he lived in honour and high employment all that time, yea, after Cyrus began to reign. For chap. x, 1, he had visions and Revelations in the third year of Cyrus. In this chapter we have, The perplexity of Nebuchadnezzar thro' his dream which he had forgotten, and which the magicians could not tell him, ver. 1-11. Orders given to destroy all the wise men of Babylon, ver. 12-15. The dream discovered to Daniel, and his thanksgiving, ver. 16-23. His discovery of the dream and the meaning of it to the king, ver. 24-45. The honour put upon Daniel and his companions, ver. 46-49."
+      "comment": "in the court of Babylon until Cyrus, and then he was in the Persian court, and he lived in honour and high employment all that time, yea, after Cyrus began to reign. For chap. x, 1, he had visions and Revelations in the third year of Cyrus."
     },
     {
       "chapter": 2,
@@ -234,7 +248,7 @@
       "verse_start": 49,
       "verse_end": 49,
       "lemma": "And he set",
-      "comment": "He substituted them as lieutenants for the king's service under Daniel, but Daniel sat in the king's gate to be ready for the king's chief business. Nebuchadnezzar erects a golden image, and requires all his subjects to worship it, ver. 1-7. He is informed that the Jewish princes refuse to worship it, ver. 8-12. They resolutely persist in their refusal, ver. 13-18. They are cast into the fiery furnace, ver. 19-23. Their preservation and the conviction of the king, ver. 24- 27. The honour which he gave to God, and the favour he shewed to his servants, ver. 28-30."
+      "comment": "He substituted them as lieutenants for the king's service under Daniel, but Daniel sat in the king's gate to be ready for the king's chief business."
     },
     {
       "chapter": 3,
@@ -290,7 +304,7 @@
       "verse_start": 26,
       "verse_end": 26,
       "lemma": "And spake",
-      "comment": "With a milder tone than before, God having abated the fire of his fury. Now he could at once acknowledge the true God to be the most high above all gods, and the three worthies to be his faithful servants. The writer of this chapter is Nebuchadnezzar himself. The story of him is given in his own words. Here is the preface, ver. 1- 3. His dream, which puzzled the magicians, ver. 4-18. The interpretation of it by Daniel, ver. 19-27. The accomplishment of it, ver. 28-33. Nebuchadnezzar's recovery and adoration of God, ver. 34-37."
+      "comment": "With a milder tone than before, God having abated the fire of his fury. Now he could at once acknowledge the true God to be the most high above all gods, and the three worthies to be his faithful servants."
     },
     {
       "chapter": 4,
@@ -402,7 +416,7 @@
       "verse_start": 37,
       "verse_end": 37,
       "lemma": "Now I praise",
-      "comment": "Thus can the Lord make the stoutest hearts to stoop, and do him homage. This doxology proceeds from his heart. Are truth - God is truth essentially: he is the rule and standard of truth, his words are truth, his ways are truth, and they are judgment: he is wise, and hath dealt justly with me for my pride, and in very faithfulness hath afflicted me, and in very tenderness hath restored me; I do, and ever shall adore him for it. Able to abase - As he hath declared upon me, in stupendous changes, which I proclaim to all the world. He had a just controversy with me, and I have no ground to quarrel with him, but to give him glory by this confession. What authority had any one to say, That this man \"was no convert?\" We can no more doubt of his salvation than of Solomon's. Belshazzar's profane feast, ver. 1-4. The hand writing on the wall, ver. 5-9. Interpreted and applied by Daniel, ver. 10-29. The accomplishment of it, ver. 30, 31."
+      "comment": "Thus can the Lord make the stoutest hearts to stoop, and do him homage. This doxology proceeds from his heart. Are truth - God is truth essentially: he is the rule and standard of truth, his words are truth, his ways are truth, and they are judgment: he is wise, and hath dealt justly with me for my pride, and in very faithfulness hath afflicted me, and in very tenderness hath restored me; I do, and ever shall adore him for it. Able to abase - As he hath declared upon me, in stupendous changes, which I proclaim to all the world. He had a just controversy with me, and I have no ground to quarrel with him, but to give him glory by this confession. What authority had any one to say, That this man \"was no convert?\" We can no more doubt of his salvation than of Solomon's."
     },
     {
       "chapter": 5,
@@ -479,7 +493,7 @@
       "verse_start": 31,
       "verse_end": 31,
       "lemma": "Darius the Mede",
-      "comment": "This was he that with Cyrus besieged and took Babylon. Daniel's preferment, ver. 1-3. Envy against him, ver. 4-5. The decree against prayer, ver. 6-9. Daniel's continuance in prayer notwithstanding, ver. 10. He is informed against and cast into the den of lions, ver. 11-17. His preservation and deliverance, ver. 18- 23. The death of his accusers, ver. 24. The decree of Darius, and prosperity of Daniel, ver. 25-28."
+      "comment": "This was he that with Cyrus besieged and took Babylon."
     },
     {
       "chapter": 6,
@@ -528,7 +542,7 @@
       "verse_start": 25,
       "verse_end": 25,
       "lemma": "In all the earth",
-      "comment": "In all that great empire. It is usual with the Turk, Tartar, Chinese, to arrogate the same universality. We come now to the prophetical part of Daniel, in which are many things hard to be understood. In this chapter we have, The vision of the four beasts, ver. 1-8. The vision of God's throne of government and judgment, ver. 9-14. The interpretation of those visions, ver. 15-28."
+      "comment": "In all that great empire. It is usual with the Turk, Tartar, Chinese, to arrogate the same universality."
     },
     {
       "chapter": 7,
@@ -633,7 +647,7 @@
       "verse_start": 28,
       "verse_end": 28,
       "lemma": "Of the matter",
-      "comment": "Of the vision, and the angel's interpretation. This and the following chapters are not writ in Chaldee, but in Hebrew, for the benefit of the Jews. Here is the vision of the ram, and the he-goat, and the little horn, ver. 1-14. The interpretation of it, ver. 15-27"
+      "comment": "Of the vision, and the angel's interpretation."
     },
     {
       "chapter": 8,
@@ -794,7 +808,7 @@
       "verse_start": 27,
       "verse_end": 27,
       "lemma": "Was sick",
-      "comment": "Being overwhelmed by a sense of the calamity that should befall the people of God. Did the king's business - Having recovered strength, he minded his place, duty and trust, and concealed the whole, that they might not see it by his countenance. Daniel's prayer for the restoration of Israel, ver. 1-23. The answer sent him by an angel, ver. 24-27. This is the clearest prophecy of the Messiah in all the Old Testament."
+      "comment": "Being overwhelmed by a sense of the calamity that should befall the people of God. Did the king's business - Having recovered strength, he minded his place, duty and trust, and concealed the whole, that they might not see it by his countenance."
     },
     {
       "chapter": 9,
@@ -864,7 +878,7 @@
       "verse_start": 27,
       "verse_end": 27,
       "lemma": "He shall confirm",
-      "comment": "Christ confirmed the new covenant,\n\n1. By the testimony of angels, of John baptist, of the wise men, of the saints then living, of Moses and Elias.\n\n2. By his preaching.\n\n3. By signs and wonders.\n\n4. By his holy life.\n\n5. By his resurrection and ascension.\n\n6. By his death and blood shedding. Shall cause the sacrifice to cease - All the Jewish rites, and Levitical worship. By his death he abrogated, and put an end to this labourious service, forever. And that determined - That spirit of slumber, which God has determined to pour on the desolate nation, 'till the time draws near, when all Israel shall be saved. This chapter and the two next make one entire vision and prophecy, given Daniel about two years after the former. This chapter is introductory: the next has the prophecy itself, and the twelfth chapter, the conclusion of it. In this we have Daniel's solemn humiliation, ver. 1-3. A glorious appearance of the Son of God, ver. 4-9. The encouragement given him to expect a full discovery of future events, ver. 10-25."
+      "comment": "Christ confirmed the new covenant,\n\n1. By the testimony of angels, of John baptist, of the wise men, of the saints then living, of Moses and Elias.\n\n2. By his preaching.\n\n3. By signs and wonders.\n\n4. By his holy life.\n\n5. By his resurrection and ascension.\n\n6. By his death and blood shedding. Shall cause the sacrifice to cease - All the Jewish rites, and Levitical worship. By his death he abrogated, and put an end to this labourious service, forever. And that determined - That spirit of slumber, which God has determined to pour on the desolate nation, 'till the time draws near, when all Israel shall be saved."
     },
     {
       "chapter": 10,
@@ -927,7 +941,7 @@
       "verse_start": 21,
       "verse_end": 21,
       "lemma": "Michael",
-      "comment": "Christ alone is the protector of his church, when all the princes of the earth desert or oppose it. A prediction of the setting up of the Grecian monarchy, ver. 1- 4. Of the affairs of Egypt and Syria, ver. 5-20. The rise and success of Antiochus Epiphanes, ver. 21-29. The mischief he would do to the Jews, ver. 30-43. His fall, ver. 44, 45."
+      "comment": "Christ alone is the protector of his church, when all the princes of the earth desert or oppose it."
     },
     {
       "chapter": 11,
@@ -1151,7 +1165,7 @@
       "verse_start": 45,
       "verse_end": 45,
       "lemma": "None shall help him",
-      "comment": "God shall cut him off in the midst of his days. And when he destroys, who can help? A promise of deliverance, and of a joyful resurrection, ver. 1- 4. A conference concerning the time of these events, ver. 5-7. An answer to Daniel's enquiry, ver. 8-13."
+      "comment": "God shall cut him off in the midst of his days. And when he destroys, who can help?"
     },
     {
       "chapter": 12,

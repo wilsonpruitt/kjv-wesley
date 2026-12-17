@@ -4,6 +4,22 @@
   "testament": "OT",
   "header": "THE BOOK OF ZECHARIAH",
   "intro": "Zechariah prophesies more particularly concerning the Messiah than Haggai had done. In the five first verses of his prophecy, he declares the scope of it. Thence to the sixth chapter he relates the visions he saw, and the instructions he received by them. He shews the Jews their present duty, chap. 7. and encourages them to hope for God's favour, chap. 8. Thence to the end, he reproves for sin, threatens the impenitent, and encourages them that feared God with gracious promises.",
+  "synopses": {
+    "1": "A call to repentance, ver. 1-6. The vision of the horses, ver.7-11. The prayer of the angel for Jerusalem answered, ver. 12-17. The vision of the four carpenters, ver. 18-21",
+    "2": "A vision signifying the prosperous state of Jerusalem, ver. 1-5. An exhortation to the Jews, to hasten into their own land, ver. 6-9. Encouragement to them that were returned, and advice to wait patiently for God, ver. 10-13.",
+    "3": "Joshua accused, cleared, and clothed with clean and fair apparel, ver. 1-5. A promise made to him, ver. 6, 7. A prophesy of Christ, the Branch, ver. 8-10.",
+    "4": "The vision of the candlestick and two olive-trees, ver. 1-3. Encouragement to the builders of the temple, ver. 4-10. The explanation of the vision, ver. 11-14.",
+    "5": "The vision of the flying roll, ver. 1-4. Of the ephah, the talent of lead, and the woman, ver. 5-11.",
+    "6": "The vision of the four chariots, representing God's government of the world, ver. 1-8. Joshua crowned as a type of Christ, ver. 9- 15.",
+    "7": "In answer to a question concerning fasting, the prophet reproves them for the mismanagement of their fasts, ver. 1-7. Exhorts them to reform their lives, ver. 8-14.",
+    "8": "A promise that Jerusalem shall be restored, ver. 1-8. That the whole church shall be established and increased, ver. 9-23.",
+    "9": "A prophecy against the Syrians and others, ver. 1-7. God will protect his people, ver. 8. A prophecy of the Messiah, ver. 9, 10. Of the deliverance and victories of the Jews, ver. 11-17.",
+    "10": "The Jews are directed to eye God in all events, ver. 1-4. To expect strength and success from him in all their struggles, ver. 5- 12.",
+    "11": "A prediction of the final destruction of the Jews, ver. 1-6. The Messiah will rule them, ver. 7, 8. But at length, provoked by their contempt of him, give them up, ver. 9-17.",
+    "12": "The enemies of the church shall not prevail against her, ver. 1-6. God will strengthen the weakest of his people, ver. 7, 8. A spirit of prayer and repentance promised, ver. 9-14.",
+    "13": "A promise of pardon, of reformation, and of the conviction and silencing of false prophets, ver. 1-6. A clear prediction of the sufferings of Christ, the destruction of the Jews, and the purifying of a remnant, ver. 7-9.",
+    "14": "The gates of hell threaten the church; but all issues well at last, ver. 1-7. The spreading of the church, ver. 8-16. The punishment of those that fought against Jerusalem, and that neglect to worship there, ver. 17-19. The increase and purity of the church, ver. 20, 21."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -108,7 +124,7 @@
       "verse_start": 21,
       "verse_end": 21,
       "lemma": "He",
-      "comment": "Christ. These - He first points to the four horns. But these - These carpenters are emblems of those instruments God will employ in breaking those destroyers. Who lift up - Who employed their arms and strength against the kingdom of Judah, to drive them out of God's inheritance. A vision signifying the prosperous state of Jerusalem, ver. 1-5. An exhortation to the Jews, to hasten into their own land, ver. 6-9. Encouragement to them that were returned, and advice to wait patiently for God, ver. 10-13."
+      "comment": "Christ. These - He first points to the four horns. But these - These carpenters are emblems of those instruments God will employ in breaking those destroyers. Who lift up - Who employed their arms and strength against the kingdom of Judah, to drive them out of God's inheritance."
     },
     {
       "chapter": 2,
@@ -199,7 +215,7 @@
       "verse_start": 13,
       "verse_end": 13,
       "lemma": "Be silent",
-      "comment": "Reverence and adore God, and expect the accomplishment of his word. All flesh - Both Jew and Gentile. He is raised up - God is on this work already, and he will not sit down again, 'till he has accomplished his whole work. Joshua accused, cleared, and clothed with clean and fair apparel, ver. 1-5. A promise made to him, ver. 6, 7. A prophesy of Christ, the Branch, ver. 8-10."
+      "comment": "Reverence and adore God, and expect the accomplishment of his word. All flesh - Both Jew and Gentile. He is raised up - God is on this work already, and he will not sit down again, 'till he has accomplished his whole work."
     },
     {
       "chapter": 3,
@@ -269,7 +285,7 @@
       "verse_start": 10,
       "verse_end": 10,
       "lemma": "In that day",
-      "comment": "Of removing the sins of my people. Shall ye call - Ye shall invite one another to refresh yourselves with the sweet fruit of the vine and fig-tree. When iniquity is taken away, we receive precious benefits from our justification, more precious than the fruits of the vine or fig-tree. And we repose ourselves in sweet tranquillity, being quiet from the fear of evil. The vision of the candlestick and two olive-trees, ver. 1-3. Encouragement to the builders of the temple, ver. 4-10. The explanation of the vision, ver. 11-14."
+      "comment": "Of removing the sins of my people. Shall ye call - Ye shall invite one another to refresh yourselves with the sweet fruit of the vine and fig-tree. When iniquity is taken away, we receive precious benefits from our justification, more precious than the fruits of the vine or fig-tree. And we repose ourselves in sweet tranquillity, being quiet from the fear of evil."
     },
     {
       "chapter": 4,
@@ -325,7 +341,7 @@
       "verse_start": 14,
       "verse_end": 14,
       "lemma": "The two anointed ones",
-      "comment": "Christ and the Holy Spirit. The Son was to be sent by the Father, and so was the Holy Ghost. And they stand by him, ready to go. The vision of the flying roll, ver. 1-4. Of the ephah, the talent of lead, and the woman, ver. 5-11."
+      "comment": "Christ and the Holy Spirit. The Son was to be sent by the Father, and so was the Holy Ghost. And they stand by him, ready to go."
     },
     {
       "chapter": 5,
@@ -381,7 +397,7 @@
       "verse_start": 11,
       "verse_end": 11,
       "lemma": "To build",
-      "comment": "Not in mercy, but in judgment. Of Shinar - Of Babylon whither many of the Jews fled, and others of them were forced by the Romans. Set there - There they shall be confined without hope of release. Her own base - They are settled upon the lees of their own unbelief: their wickedness is established on its own bases. The vision of the four chariots, representing God's government of the world, ver. 1-8. Joshua crowned as a type of Christ, ver. 9- 15."
+      "comment": "Not in mercy, but in judgment. Of Shinar - Of Babylon whither many of the Jews fled, and others of them were forced by the Romans. Set there - There they shall be confined without hope of release. Her own base - They are settled upon the lees of their own unbelief: their wickedness is established on its own bases."
     },
     {
       "chapter": 6,
@@ -465,7 +481,7 @@
       "verse_start": 15,
       "verse_end": 15,
       "lemma": "They that are far off",
-      "comment": "This verse hath a double reference, one to the Jews, and the building of the material temple, the other to the bringing in of the Gentiles. And this - The literal part shall come to pass in your day, if you will obey the voice of the Lord. The mystical part shall come to pass also, and, if you will believe and obey, the Gentiles shall come in and be your brethren, and help to build the temple, the spiritual temple. But if you rebel and obey not, you shall be cast out and the Gentiles be taken in, to be God's people. In answer to a question concerning fasting, the prophet reproves them for the mismanagement of their fasts, ver. 1-7. Exhorts them to reform their lives, ver. 8-14."
+      "comment": "This verse hath a double reference, one to the Jews, and the building of the material temple, the other to the bringing in of the Gentiles. And this - The literal part shall come to pass in your day, if you will obey the voice of the Lord. The mystical part shall come to pass also, and, if you will believe and obey, the Gentiles shall come in and be your brethren, and help to build the temple, the spiritual temple. But if you rebel and obey not, you shall be cast out and the Gentiles be taken in, to be God's people."
     },
     {
       "chapter": 7,
@@ -535,7 +551,7 @@
       "verse_start": 14,
       "verse_end": 14,
       "lemma": "They laid the land desolate",
-      "comment": "By their sins. A promise that Jerusalem shall be restored, ver. 1-8. That the whole church shall be established and increased, ver. 9-23."
+      "comment": "By their sins."
     },
     {
       "chapter": 8,
@@ -654,7 +670,7 @@
       "verse_start": 23,
       "verse_end": 23,
       "lemma": "Ten men",
-      "comment": "That is, many men. All languages - No nation is any longer excluded. A Jew - To whom the gospel was first preached. We have heard - And now see, and are assured. That God - The true God, the only true God, whom to know is life eternal. A prophecy against the Syrians and others, ver. 1-7. God will protect his people, ver. 8. A prophecy of the Messiah, ver. 9, 10. Of the deliverance and victories of the Jews, ver. 11-17."
+      "comment": "That is, many men. All languages - No nation is any longer excluded. A Jew - To whom the gospel was first preached. We have heard - And now see, and are assured. That God - The true God, the only true God, whom to know is life eternal."
     },
     {
       "chapter": 9,
@@ -766,7 +782,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "His goodness",
-      "comment": "Infinite goodness is the fountain of all the good done for this people. His beauty - How wonderful the beauty of Divine Providence in Israel's deliverance and salvation? Corn - Plentiful harvests shall make the young men chearful in sowing, reaping, and eating the fruits thereof. New wine - There shall be such plenty of wine, that all, young and old, shall be cheared with it. The Jews are directed to eye God in all events, ver. 1-4. To expect strength and success from him in all their struggles, ver. 5- 12."
+      "comment": "Infinite goodness is the fountain of all the good done for this people. His beauty - How wonderful the beauty of Divine Providence in Israel's deliverance and salvation? Corn - Plentiful harvests shall make the young men chearful in sowing, reaping, and eating the fruits thereof. New wine - There shall be such plenty of wine, that all, young and old, shall be cheared with it."
     },
     {
       "chapter": 10,
@@ -843,7 +859,7 @@
       "verse_start": 12,
       "verse_end": 12,
       "lemma": "Walk up and down",
-      "comment": "Shall manage all their affairs. In his name - By power and wisdom given from above, to the glory of our God, and our Redeemer. A prediction of the final destruction of the Jews, ver. 1-6. The Messiah will rule them, ver. 7, 8. But at length, provoked by their contempt of him, give them up, ver. 9-17."
+      "comment": "Shall manage all their affairs. In his name - By power and wisdom given from above, to the glory of our God, and our Redeemer."
     },
     {
       "chapter": 11,
@@ -948,7 +964,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "The idol shepherd",
-      "comment": "To them that are but the images of shepherds. That leaveth - Casts off the care of the flock. The sword - Of the enemy, shall break his strength and be-fool his counsels. Dried up - They that have gifts which qualify them to do good, if they do it not, they will be taken away. They that should have been workmen, but were slothful, and would do nothing, will justly have their arm dried up. And they that should have been watchmen, but were drowsy, will justly have their eye blinded. The enemies of the church shall not prevail against her, ver. 1-6. God will strengthen the weakest of his people, ver. 7, 8. A spirit of prayer and repentance promised, ver. 9-14."
+      "comment": "To them that are but the images of shepherds. That leaveth - Casts off the care of the flock. The sword - Of the enemy, shall break his strength and be-fool his counsels. Dried up - They that have gifts which qualify them to do good, if they do it not, they will be taken away. They that should have been workmen, but were slothful, and would do nothing, will justly have their arm dried up. And they that should have been watchmen, but were drowsy, will justly have their eye blinded."
     },
     {
       "chapter": 12,
@@ -1032,7 +1048,7 @@
       "verse_start": 13,
       "verse_end": 13,
       "lemma": "The house of Levi",
-      "comment": "The sacerdotal tribe were the most bitter persecutors of Christ, they hired the traitor, they sought witness; the high priest, (head of that family) condemned him to die, for all which they shall one day reckon with God, and therefore above other tribes they are particularly named as chief mourners for their cruelty to Christ. A promise of pardon, of reformation, and of the conviction and silencing of false prophets, ver. 1-6. A clear prediction of the sufferings of Christ, the destruction of the Jews, and the purifying of a remnant, ver. 7-9."
+      "comment": "The sacerdotal tribe were the most bitter persecutors of Christ, they hired the traitor, they sought witness; the high priest, (head of that family) condemned him to die, for all which they shall one day reckon with God, and therefore above other tribes they are particularly named as chief mourners for their cruelty to Christ."
     },
     {
       "chapter": 13,
@@ -1081,7 +1097,7 @@
       "verse_start": 8,
       "verse_end": 8,
       "lemma": "Two parts",
-      "comment": "Not precisely two, but the greater part shall die a temporal death, by the sword of Titus, or in eternal death under unbelief. The third - A remnant, the lesser part, shall escape or be preserved. The gates of hell threaten the church; but all issues well at last, ver. 1-7. The spreading of the church, ver. 8-16. The punishment of those that fought against Jerusalem, and that neglect to worship there, ver. 17-19. The increase and purity of the church, ver. 20, 21."
+      "comment": "Not precisely two, but the greater part shall die a temporal death, by the sword of Titus, or in eternal death under unbelief. The third - A remnant, the lesser part, shall escape or be preserved."
     },
     {
       "chapter": 14,

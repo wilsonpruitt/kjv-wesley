@@ -3,7 +3,7 @@
     "slug": "matthew",
     "name": "Matthew",
     "testament": "NT",
-    "note_count": 704,
+    "note_count": 696,
     "chapter_count": 28,
     "max_chapter": 28
   },
@@ -11,7 +11,7 @@
     "slug": "mark",
     "name": "Mark",
     "testament": "NT",
-    "note_count": 310,
+    "note_count": 308,
     "chapter_count": 16,
     "max_chapter": 16
   },
@@ -19,7 +19,7 @@
     "slug": "luke",
     "name": "Luke",
     "testament": "NT",
-    "note_count": 589,
+    "note_count": 585,
     "chapter_count": 24,
     "max_chapter": 24
   },
@@ -27,7 +27,7 @@
     "slug": "john",
     "name": "John",
     "testament": "NT",
-    "note_count": 578,
+    "note_count": 575,
     "chapter_count": 21,
     "max_chapter": 21
   },
@@ -35,7 +35,7 @@
     "slug": "acts",
     "name": "Acts",
     "testament": "NT",
-    "note_count": 676,
+    "note_count": 669,
     "chapter_count": 28,
     "max_chapter": 28
   },
@@ -43,7 +43,7 @@
     "slug": "romans",
     "name": "Romans",
     "testament": "NT",
-    "note_count": 386,
+    "note_count": 383,
     "chapter_count": 16,
     "max_chapter": 16
   },
@@ -51,7 +51,7 @@
     "slug": "1corinthians",
     "name": "1 Corinthians",
     "testament": "NT",
-    "note_count": 388,
+    "note_count": 386,
     "chapter_count": 16,
     "max_chapter": 16
   },
@@ -59,7 +59,7 @@
     "slug": "2corinthians",
     "name": "2 Corinthians",
     "testament": "NT",
-    "note_count": 221,
+    "note_count": 216,
     "chapter_count": 13,
     "max_chapter": 13
   },
@@ -67,7 +67,7 @@
     "slug": "galatians",
     "name": "Galatians",
     "testament": "NT",
-    "note_count": 144,
+    "note_count": 141,
     "chapter_count": 6,
     "max_chapter": 6
   },
@@ -75,7 +75,7 @@
     "slug": "ephesians",
     "name": "Ephesians",
     "testament": "NT",
-    "note_count": 143,
+    "note_count": 141,
     "chapter_count": 6,
     "max_chapter": 6
   },
@@ -83,7 +83,7 @@
     "slug": "philippians",
     "name": "Philippians",
     "testament": "NT",
-    "note_count": 89,
+    "note_count": 87,
     "chapter_count": 4,
     "max_chapter": 4
   },
@@ -91,7 +91,7 @@
     "slug": "colossians",
     "name": "Colossians",
     "testament": "NT",
-    "note_count": 78,
+    "note_count": 76,
     "chapter_count": 4,
     "max_chapter": 4
   },
@@ -99,7 +99,7 @@
     "slug": "1thessalonians",
     "name": "1 Thessalonians",
     "testament": "NT",
-    "note_count": 69,
+    "note_count": 66,
     "chapter_count": 5,
     "max_chapter": 5
   },
@@ -107,7 +107,7 @@
     "slug": "2thessalonians",
     "name": "2 Thessalonians",
     "testament": "NT",
-    "note_count": 36,
+    "note_count": 33,
     "chapter_count": 3,
     "max_chapter": 3
   },
@@ -115,7 +115,7 @@
     "slug": "1timothy",
     "name": "1 Timothy",
     "testament": "NT",
-    "note_count": 98,
+    "note_count": 96,
     "chapter_count": 6,
     "max_chapter": 6
   },
@@ -123,7 +123,7 @@
     "slug": "2timothy",
     "name": "2 Timothy",
     "testament": "NT",
-    "note_count": 66,
+    "note_count": 64,
     "chapter_count": 4,
     "max_chapter": 4
   },
@@ -131,7 +131,7 @@
     "slug": "titus",
     "name": "Titus",
     "testament": "NT",
-    "note_count": 45,
+    "note_count": 39,
     "chapter_count": 3,
     "max_chapter": 3
   },
@@ -147,7 +147,7 @@
     "slug": "hebrews",
     "name": "Hebrews",
     "testament": "NT",
-    "note_count": 275,
+    "note_count": 273,
     "chapter_count": 13,
     "max_chapter": 13
   },
@@ -155,7 +155,7 @@
     "slug": "james",
     "name": "James",
     "testament": "NT",
-    "note_count": 94,
+    "note_count": 92,
     "chapter_count": 5,
     "max_chapter": 5
   },
@@ -163,7 +163,7 @@
     "slug": "1peter",
     "name": "1 Peter",
     "testament": "NT",
-    "note_count": 98,
+    "note_count": 97,
     "chapter_count": 5,
     "max_chapter": 5
   },
@@ -171,7 +171,7 @@
     "slug": "2peter",
     "name": "2 Peter",
     "testament": "NT",
-    "note_count": 56,
+    "note_count": 54,
     "chapter_count": 3,
     "max_chapter": 3
   },
@@ -179,7 +179,7 @@
     "slug": "1john",
     "name": "1 John",
     "testament": "NT",
-    "note_count": 101,
+    "note_count": 98,
     "chapter_count": 5,
     "max_chapter": 5
   },
@@ -203,7 +203,7 @@
     "slug": "jude",
     "name": "Jude",
     "testament": "NT",
-    "note_count": 23,
+    "note_count": 18,
     "chapter_count": 1,
     "max_chapter": 1
   },
@@ -219,7 +219,7 @@
     "slug": "genesis",
     "name": "Genesis",
     "testament": "OT",
-    "note_count": 549,
+    "note_count": 540,
     "chapter_count": 50,
     "max_chapter": 50
   },
@@ -227,7 +227,7 @@
     "slug": "exodus",
     "name": "Exodus",
     "testament": "OT",
-    "note_count": 459,
+    "note_count": 447,
     "chapter_count": 40,
     "max_chapter": 40
   },
@@ -235,7 +235,7 @@
     "slug": "leviticus",
     "name": "Leviticus",
     "testament": "OT",
-    "note_count": 476,
+    "note_count": 471,
     "chapter_count": 27,
     "max_chapter": 27
   },
@@ -243,7 +243,7 @@
     "slug": "numbers",
     "name": "Numbers",
     "testament": "OT",
-    "note_count": 538,
+    "note_count": 531,
     "chapter_count": 36,
     "max_chapter": 36
   },
@@ -259,7 +259,7 @@
     "slug": "joshua",
     "name": "Joshua",
     "testament": "OT",
-    "note_count": 393,
+    "note_count": 389,
     "chapter_count": 24,
     "max_chapter": 24
   },
@@ -267,7 +267,7 @@
     "slug": "judges",
     "name": "Judges",
     "testament": "OT",
-    "note_count": 433,
+    "note_count": 429,
     "chapter_count": 21,
     "max_chapter": 21
   },
@@ -275,7 +275,7 @@
     "slug": "ruth",
     "name": "Ruth",
     "testament": "OT",
-    "note_count": 55,
+    "note_count": 53,
     "chapter_count": 4,
     "max_chapter": 4
   },
@@ -355,7 +355,7 @@
     "slug": "job",
     "name": "Job",
     "testament": "OT",
-    "note_count": 764,
+    "note_count": 759,
     "chapter_count": 42,
     "max_chapter": 42
   },
@@ -379,7 +379,7 @@
     "slug": "ecclesiastes",
     "name": "Ecclesiastes",
     "testament": "OT",
-    "note_count": 197,
+    "note_count": 194,
     "chapter_count": 12,
     "max_chapter": 12
   },
@@ -387,7 +387,7 @@
     "slug": "songofsolomon",
     "name": "Song of Solomon",
     "testament": "OT",
-    "note_count": 112,
+    "note_count": 108,
     "chapter_count": 8,
     "max_chapter": 8
   },
@@ -443,7 +443,7 @@
     "slug": "joel",
     "name": "Joel",
     "testament": "OT",
-    "note_count": 63,
+    "note_count": 59,
     "chapter_count": 3,
     "max_chapter": 3
   },
@@ -475,7 +475,7 @@
     "slug": "micah",
     "name": "Micah",
     "testament": "OT",
-    "note_count": 99,
+    "note_count": 97,
     "chapter_count": 7,
     "max_chapter": 7
   },

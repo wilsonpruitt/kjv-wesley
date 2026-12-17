@@ -4,6 +4,11 @@
   "testament": "OT",
   "header": "THE BOOK OF NAHUM",
   "intro": "NAHUM prophesies wholly of the destruction of Nineveh. He is supposed to have lived in the time of Hezekiah, and to have prophesied after the captivity of Israel, by the king of Assyria, which was in the ninth year of Hezekiah, five years before Sennacherib's invading Judah.",
+  "synopses": {
+    "1": "The inscription of the book, ver. 1. A magnificent display of the glory of God, ver. 2-8. A particular application of this, to the destruction of Sennacherib's army, ver. 9-15.",
+    "2": "The approach of the enemy and taking the city, ver. 1-6. The consequences thereof, ver. 7-10. Sin the cause of all, ver. 11-13.",
+    "3": "The sins of Nineveh, and judgments pursuing them, ver. 1-7. Instances of like judgments for like sins, ver. 18-11. The overthrow of all wherein they trusted, ver. 12-19."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -87,7 +92,7 @@
       "verse_start": 15,
       "verse_end": 15,
       "lemma": "Keep",
-      "comment": "Be careful to serve God. Thy vows - Made in thy distress. The wicked - That wicked oppressor, Sennacherib. The approach of the enemy and taking the city, ver. 1-6. The consequences thereof, ver. 7-10. Sin the cause of all, ver. 11-13."
+      "comment": "Be careful to serve God. Thy vows - Made in thy distress. The wicked - That wicked oppressor, Sennacherib."
     },
     {
       "chapter": 2,
@@ -171,7 +176,7 @@
       "verse_start": 13,
       "verse_end": 13,
       "lemma": "I will burn her",
-      "comment": "Nineveh. In the smoke - The city being first plundered, then burnt; these chariots were burnt in that smoke. Thy prey - Cause thee to cease from making a prey any more. Thy messengers - Embassadors or muster-masters. Probably this refers to Rabshaketh who had blasphemed the living God. Those are not worthy to be heard again, that have once spoken reproachfully against God. The sins of Nineveh, and judgments pursuing them, ver. 1-7. Instances of like judgments for like sins, ver. 18-11. The overthrow of all wherein they trusted, ver. 12-19."
+      "comment": "Nineveh. In the smoke - The city being first plundered, then burnt; these chariots were burnt in that smoke. Thy prey - Cause thee to cease from making a prey any more. Thy messengers - Embassadors or muster-masters. Probably this refers to Rabshaketh who had blasphemed the living God. Those are not worthy to be heard again, that have once spoken reproachfully against God."
     },
     {
       "chapter": 3,

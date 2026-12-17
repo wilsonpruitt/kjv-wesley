@@ -4,6 +4,19 @@
   "testament": "OT",
   "header": "THE BOOK OF PROVERBS",
   "intro": "WE have here a new way of writing, wherein Divine wisdom is taught us in Proverbs or short sentences, which contain their whole design within themselves, and are not connected with one another. And these Proverbs of Solomon are not merely a collection of the wise sayings which had been formerly delivered, but were the dictates of the Spirit of God in Solomon: so that it is God by Solomon that here speaks to us. I say, to us: for when Solomon speaks to his son, St. Paul says, The exhortation speaketh to us, as unto children. The nine first chapters are as a preface exhorting us to the study and practice of wisdom, and warning us against the things that would hinder it. We have then the first volume of Solomon's Proverbs, chap. 10-24. After that a second volume, chap. 25-29. And then Agur's prophecy, chap. 30. And Lemuel's, chap. 31. The scope of all is, to direct us so to order our conversation, that we may see the salvation of God.",
+  "synopses": {
+    "1": "The title of the book, shewing the general design of it, ver. 1-6. The first principle of it recommended, ver. 7-9. A caution against bad company, ver. 10-19. Wisdom's reasonings with the sons of men, and the certain ruin of those who will not hearken unto them, ver. 20-33.",
+    "2": "Solomon shews, that they who diligently seek wisdom shall find it, ver. 1-9. He shews the advantage of it, that it would preserve them from evil men, ver. 10-15. And evil women, ver. 16-19. And would lead them into, and keep them in the way of good men, ver. 20-22.",
+    "3": "An exhortation to be steadily religious, ver. 1-4. To trust God, ver. 5, 6. To fear him, ver. 7, 8. To honour him with our substance, ver. 9, 10. To bear affliction well, ver. 11-12. The praise of wisdom, ver. 13-20. The good effects of adhering to it, ver. 21-26. Caution, against uncharitableness, strife, envy; if we would avoid a curse and inherit a blessing, ver. 27-35.",
+    "4": "An exhortation to the study of wisdom, is forced by various arguments, ver. 1-13. A caution against bad company, ver. 14-19. Directions for the attaining and keeping of wisdom, ver. 20-27.",
+    "5": "A farther exhortation to wisdom, ver. 1, 2. A caution against whoredom, ver. 3-14. Remedies against it, ver. 15-23.",
+    "6": "A caution against suretyship, ver. 1-5. Against slothfulness, ver. 6-11. The practice and end of a mischievous man, ver. 12-15. Account of seven things which God hates, ver. 16-19. An exhortation to keep the commandments, ver. 20-23. Farther warnings against whoredom, ver. 24-35.",
+    "7": "An exhortation to cleave to wisdom, as a preservative from strange women, ver. 1-5. The snares they lay for unwary young men, ver. 6-23. A serious caution against coming near them, ver. 24-37.",
+    "8": "A recommendation of Divine wisdom, ver. 1-21. The praise of the Son of God, the eternal Wisdom of the Father, ver. 22-31. An exhortation to hearken to him, ver. 32-36.",
+    "9": "Christ, under the name of wisdom invites us to his entertainment, ver. 1-6. Foretells the different successes of his invitation, ver. 7-9. Shews the fruit of fearing God, ver. 10-12. Sin, in the person of a foolish woman invites us to her entertainment, ver. 13-17. Which ends in destruction, ver. 18",
+    "10": "Here the Proverbs, properly so called, begin. They are short, but weighty sentences, most of which are two sentences in one verse, illustrating each other. But it is seldom there is any coherence between the verses, much less any thread of discourse.",
+    "31": "An exhortation to Lemuel, ver. 1-9. A description of good wife, ver. 10-31."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -136,7 +149,7 @@
       "verse_start": 32,
       "verse_end": 32,
       "lemma": "Turning",
-      "comment": "From God. Destroy - Shall prove the occasion of their ruin, by making them presumptuous, and secure. Solomon shews, that they who diligently seek wisdom shall find it, ver. 1-9. He shews the advantage of it, that it would preserve them from evil men, ver. 10-15. And evil women, ver. 16-19. And would lead them into, and keep them in the way of good men, ver. 20-22."
+      "comment": "From God. Destroy - Shall prove the occasion of their ruin, by making them presumptuous, and secure."
     },
     {
       "chapter": 2,
@@ -220,7 +233,7 @@
       "verse_start": 20,
       "verse_end": 20,
       "lemma": "That",
-      "comment": "This depends upon ver. 11, and is mentioned as another happy fruit of wisdom. An exhortation to be steadily religious, ver. 1-4. To trust God, ver. 5, 6. To fear him, ver. 7, 8. To honour him with our substance, ver. 9, 10. To bear affliction well, ver. 11-12. The praise of wisdom, ver. 13-20. The good effects of adhering to it, ver. 21-26. Caution, against uncharitableness, strife, envy; if we would avoid a curse and inherit a blessing, ver. 27-35."
+      "comment": "This depends upon ver. 11, and is mentioned as another happy fruit of wisdom."
     },
     {
       "chapter": 3,
@@ -388,7 +401,7 @@
       "verse_start": 35,
       "verse_end": 35,
       "lemma": "Shame",
-      "comment": "Instead of that glory which they seek. An exhortation to the study of wisdom, is forced by various arguments, ver. 1-13. A caution against bad company, ver. 14-19. Directions for the attaining and keeping of wisdom, ver. 20-27."
+      "comment": "Instead of that glory which they seek."
     },
     {
       "chapter": 4,
@@ -486,7 +499,7 @@
       "verse_start": 26,
       "verse_end": 26,
       "lemma": "Ponder",
-      "comment": "Consider thine actions before thou dost them, and see that they agree with the rule. And - Let thine actions be uniformly and constantly good in spite of all temptations. A farther exhortation to wisdom, ver. 1, 2. A caution against whoredom, ver. 3-14. Remedies against it, ver. 15-23."
+      "comment": "Consider thine actions before thou dost them, and see that they agree with the rule. And - Let thine actions be uniformly and constantly good in spite of all temptations."
     },
     {
       "chapter": 5,
@@ -570,7 +583,7 @@
       "verse_start": 23,
       "verse_end": 23,
       "lemma": "Die",
-      "comment": "He shall die in his sins. Astray-From the way of life, and from eternal salvation. A caution against suretyship, ver. 1-5. Against slothfulness, ver. 6-11. The practice and end of a mischievous man, ver. 12-15. Account of seven things which God hates, ver. 16-19. An exhortation to keep the commandments, ver. 20-23. Farther warnings against whoredom, ver. 24-35."
+      "comment": "He shall die in his sins. Astray-From the way of life, and from eternal salvation."
     },
     {
       "chapter": 6,
@@ -668,7 +681,7 @@
       "verse_start": 34,
       "verse_end": 34,
       "lemma": "Rage",
-      "comment": "It enflames a man with rage. In the day - When he hath an opportunity to avenge himself. An exhortation to cleave to wisdom, as a preservative from strange women, ver. 1-5. The snares they lay for unwary young men, ver. 6-23. A serious caution against coming near them, ver. 24-37."
+      "comment": "It enflames a man with rage. In the day - When he hath an opportunity to avenge himself."
     },
     {
       "chapter": 7,
@@ -731,7 +744,7 @@
       "verse_start": 23,
       "verse_end": 23,
       "lemma": "His liver",
-      "comment": "His vital parts, 'till his life be lost. A recommendation of Divine wisdom, ver. 1-21. The praise of the Son of God, the eternal Wisdom of the Father, ver. 22-31. An exhortation to hearken to him, ver. 32-36."
+      "comment": "His vital parts, 'till his life be lost."
     },
     {
       "chapter": 8,
@@ -871,7 +884,7 @@
       "verse_start": 34,
       "verse_end": 34,
       "lemma": "Waiting",
-      "comment": "As servants or clients, wait at the doors of princes or persons of eminency. Christ, under the name of wisdom invites us to his entertainment, ver. 1-6. Foretells the different successes of his invitation, ver. 7-9. Shews the fruit of fearing God, ver. 10-12. Sin, in the person of a foolish woman invites us to her entertainment, ver. 13-17. Which ends in destruction, ver. 18"
+      "comment": "As servants or clients, wait at the doors of princes or persons of eminency."
     },
     {
       "chapter": 9,
@@ -948,7 +961,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "Sweet",
-      "comment": "From the difficulty of obtaining them; and because the very prohibition renders them more grateful to corrupt nature. Here the Proverbs, properly so called, begin. They are short, but weighty sentences, most of which are two sentences in one verse, illustrating each other. But it is seldom there is any coherence between the verses, much less any thread of discourse."
+      "comment": "From the difficulty of obtaining them; and because the very prohibition renders them more grateful to corrupt nature."
     },
     {
       "chapter": 10,
@@ -3622,7 +3635,7 @@
       "verse_start": 33,
       "verse_end": 33,
       "lemma": "The forcing",
-      "comment": "The stirring up of wrath, either in a man's self towards others, by giving way to passion; or in others by reproaches, or any other provocations. Bringeth forth - Is the cause of many quarrels. An exhortation to Lemuel, ver. 1-9. A description of good wife, ver. 10-31."
+      "comment": "The stirring up of wrath, either in a man's self towards others, by giving way to passion; or in others by reproaches, or any other provocations. Bringeth forth - Is the cause of many quarrels."
     },
     {
       "chapter": 31,

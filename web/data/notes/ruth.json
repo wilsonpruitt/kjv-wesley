@@ -3,22 +3,14 @@
   "name": "Ruth",
   "testament": "OT",
   "header": "THE BOOK OF RUTH",
-  "intro": "This short history fitly follows the book of Judges, the events related therein happening in the time of the Judges. It was probably wrote by Samuel. The design of it is,",
+  "intro": "This short history fitly follows the book of Judges, the events related therein happening in the time of the Judges. It was probably wrote by Samuel. The design of it is,\n\n1. To lead us to Providence, acknowledging God in all our ways;\n\n2. To lead to Christ, who descended from Ruth, and part of whose genealogy concludes the book",
+  "synopses": {
+    "1": "Naomi removes to Moab, ver. 1, 2. Her husband and sons die, ver. 3-5. Designing to return to Bethlehem, she addresses her daughters-in-law, ver. 6-13. Orpah stays, but Ruth returns with her, ver. 14-18. They came to Bethlehem, ver. 19-22.",
+    "2": "Providence directs Ruth to glean in Boaz's field, ver. 1-3. The favour which Boaz shewed her, ver. 4-16. Her return to Naomi, ver. 17-23.",
+    "3": "The directions Naomi gives to Ruth, ver. 1-5. Her punctual observance of them, ver. 6, 7. The honourable treatment which Boaz gave her, ver. 8-15. Her return to Naomi, ver. 16-18.",
+    "4": "The next kinsman refuses to marry Ruth, ver. 1-8. Boaz marries her, ver. 9-12. Their issue, ver. 13-22."
+  },
   "notes": [
-    {
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "lemma": "",
-      "comment": "To lead us to Providence, acknowledging God in all our ways;"
-    },
-    {
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "lemma": "",
-      "comment": "To lead to Christ, who descended from Ruth, and part of whose genealogy concludes the book Naomi removes to Moab, ver. 1, 2. Her husband and sons die, ver. 3-5. Designing to return to Bethlehem, she addresses her daughters-in-law, ver. 6-13. Orpah stays, but Ruth returns with her, ver. 14-18. They came to Bethlehem, ver. 19-22."
-    },
     {
       "chapter": 1,
       "verse_start": 1,
@@ -115,7 +107,7 @@
       "verse_start": 21,
       "verse_end": 21,
       "lemma": "Full",
-      "comment": "With my husband and sons, and a plentiful estate for our support. Testified - That is, hath born witness, as it were, in judgment, and given sentence against me. Providence directs Ruth to glean in Boaz's field, ver. 1-3. The favour which Boaz shewed her, ver. 4-16. Her return to Naomi, ver. 17-23."
+      "comment": "With my husband and sons, and a plentiful estate for our support. Testified - That is, hath born witness, as it were, in judgment, and given sentence against me."
     },
     {
       "chapter": 2,
@@ -227,7 +219,7 @@
       "verse_start": 22,
       "verse_end": 22,
       "lemma": "Other field",
-      "comment": "Whereby thou wilt both expose thyself to many inconveniences, which thou mayst expect from strangers; and incur his displeasure, as if thou didst despise his kindness. The directions Naomi gives to Ruth, ver. 1-5. Her punctual observance of them, ver. 6, 7. The honourable treatment which Boaz gave her, ver. 8-15. Her return to Naomi, ver. 16-18."
+      "comment": "Whereby thou wilt both expose thyself to many inconveniences, which thou mayst expect from strangers; and incur his displeasure, as if thou didst despise his kindness."
     },
     {
       "chapter": 3,
@@ -304,7 +296,7 @@
       "verse_start": 16,
       "verse_end": 16,
       "lemma": "Who art thou?",
-      "comment": "This is not a question of doubting, but of wonder, as if she had said, Art thou in very deed my daughter? I can hardly believe it. How camest thou hither in this manner, and thus early? The next kinsman refuses to marry Ruth, ver. 1-8. Boaz marries her, ver. 9-12. Their issue, ver. 13-22."
+      "comment": "This is not a question of doubting, but of wonder, as if she had said, Art thou in very deed my daughter? I can hardly believe it. How camest thou hither in this manner, and thus early?"
     },
     {
       "chapter": 4,

@@ -4,6 +4,13 @@
   "testament": "OT",
   "header": "THE LAMENTATIONS OF JEREMIAH",
   "intro": "THIS book in Greek, Latin, and English, has its name from the subject matter of it, which is Lamentation. So also among the Hebrew writers; but in the Hebrew it takes its name from the first word of the book, as the five books of Moses have. That it was wrote by Jeremiah none can question, because in the Hebrew it is styled, The book of Jeremiah. There is little controversy about the time, or occasion of writing it. That the occasion was the miseries of the people, by reason of the famine, sword, and captivity, is evident. Probably Jeremiah began to write upon the death of Josiah, and continued to the time of the captivity, setting down all the miseries the people suffered all along to that time. The design of the writing, as to those whom it immediately concerned, is plain and obvious, namely, to affect the people with those judgments which came upon them for their sins: as to us (upon whom the ends of the world are come) to mind us to take heed of their sins, lest we be sharers in their plagues. The book is made up of complaints of their lamentable condition; petitions to God for mercy; and prophecies both of their better estate, and the ruin of their enemies. In the four first chapters are several alphabets of letters beginning the several verses, each verse beginning with a new letter, only chap. 3, every three verses begin with a new letter. It seems the chapters were so composed, for the advantage of their memories. The whole book lets us see from what an height of dignity, to what a depth misery sin may bring a nation, how much soever interested in God; and directs us to our duty in a state of affliction.",
+  "synopses": {
+    "1": "Jeremiah laments the former excellency and present misery of Jerusalem for her sin, ver. 1-11. She complains of her grief, ver. 12-17. Confesses God's judgments to be righteous: and prays to him, ver. 18-22.",
+    "2": "Jeremiah laments the misery of Jerusalem, and its causes, and their enemies derision, ver. 1-17. An exhortation to true sorrow and repentance, and a fervent prayer, ver. 18-22.",
+    "3": "The faithful bewail their misery, ver. 1-21. They nourish their hope by considering the justice, providence, and mercies of God, ver. 22-36. They stir up themselves to repentance, patience, prayers and confidence of deliverance for themselves, and divine vengeance on their enemies, ver. 37-66.",
+    "4": "Zion bewaileth her misery: confesseth her sins, ver. 1-6. Miseries of the chief ones: women who killed and dressed their own children, ver. 7-12. The sin of the false prophets and priests, their vain hope, ver. 13-19. Their king taken prisoner, ver. 20. Edom is threatened, and Zion comforted, ver. 21, 22.",
+    "5": "An humble prayer, presenting to the Lord their great misery, ver. 1-15. Confessing their sins, ver. 16-18. Imploring deliverance, ver. 19-22."
+  },
   "notes": [
     {
       "chapter": 1,
@@ -101,7 +108,7 @@
       "verse_start": 21,
       "verse_end": 21,
       "lemma": "They",
-      "comment": "The neighbouring nations. Like me - But thou hast foretold their destruction also, and hast by me proclaimed it: and thou shalt in that day bring them into as sad a condition as I am in now. Jeremiah laments the misery of Jerusalem, and its causes, and their enemies derision, ver. 1-17. An exhortation to true sorrow and repentance, and a fervent prayer, ver. 18-22."
+      "comment": "The neighbouring nations. Like me - But thou hast foretold their destruction also, and hast by me proclaimed it: and thou shalt in that day bring them into as sad a condition as I am in now."
     },
     {
       "chapter": 2,
@@ -213,7 +220,7 @@
       "verse_start": 22,
       "verse_end": 22,
       "lemma": "My terrors",
-      "comment": "As my people were wont to be called together from all parts in a solemn day, so now my terrible enemies, or terrible things are by thee called together. The faithful bewail their misery, ver. 1-21. They nourish their hope by considering the justice, providence, and mercies of God, ver. 22-36. They stir up themselves to repentance, patience, prayers and confidence of deliverance for themselves, and divine vengeance on their enemies, ver. 37-66."
+      "comment": "As my people were wont to be called together from all parts in a solemn day, so now my terrible enemies, or terrible things are by thee called together."
     },
     {
       "chapter": 3,
@@ -395,7 +402,7 @@
       "verse_start": 66,
       "verse_end": 66,
       "lemma": "Persecute",
-      "comment": "Many passages of this nature which we meet with are prophecies, some of them may be both prophecies and prayers. Zion bewaileth her misery: confesseth her sins, ver. 1-6. Miseries of the chief ones: women who killed and dressed their own children, ver. 7-12. The sin of the false prophets and priests, their vain hope, ver. 13-19. Their king taken prisoner, ver. 20. Edom is threatened, and Zion comforted, ver. 21, 22."
+      "comment": "Many passages of this nature which we meet with are prophecies, some of them may be both prophecies and prayers."
     },
     {
       "chapter": 4,
@@ -500,7 +507,7 @@
       "verse_start": 22,
       "verse_end": 22,
       "lemma": "Captivity",
-      "comment": "Not for thy past sins. Thy sins - By the punishment of them. An humble prayer, presenting to the Lord their great misery, ver. 1-15. Confessing their sins, ver. 16-18. Imploring deliverance, ver. 19-22."
+      "comment": "Not for thy past sins. Thy sins - By the punishment of them."
     },
     {
       "chapter": 5,

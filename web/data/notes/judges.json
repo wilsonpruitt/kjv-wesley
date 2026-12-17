@@ -3,36 +3,31 @@
   "name": "Judges",
   "testament": "OT",
   "header": "THE BOOK OF JUDGES",
-  "intro": "This book contains the history of the Israelites under the Judges, which lasted two hundred and ninety nine years: under Othniel, forty, under Ehud, eighty, under Barak, forty, under Gideon, forty, under Abimelek, three, under Tola, twenty-three, under Jair, twenty-two, under Jephtha, six, under Ibzan, seven, under Elon, ten, under Abdon, eight, under Samson, twenty. As for the years of their servitude, they coincide with the years of some or other of the Judges. In the five last chapters we have an account of some memorable events, which happened in the days when the Judges ruled. As to the state of Israel during this period,",
+  "intro": "This book contains the history of the Israelites under the Judges, which lasted two hundred and ninety nine years: under Othniel, forty, under Ehud, eighty, under Barak, forty, under Gideon, forty, under Abimelek, three, under Tola, twenty-three, under Jair, twenty-two, under Jephtha, six, under Ibzan, seven, under Elon, ten, under Abdon, eight, under Samson, twenty. As for the years of their servitude, they coincide with the years of some or other of the Judges. In the five last chapters we have an account of some memorable events, which happened in the days when the Judges ruled. As to the state of Israel during this period,\n\n1. They were miserably corrupted, and miserably oppressed. Yet we may hope, the tabernacle service was kept up, and that many attended it.\n\n2. It seems, each tribe had its government within itself, and acted separately, without any common head. This occasioned many differences among themselves.\n\n3. The government of the Judges was not constant but occasional. By their judging Israel is meant chiefly, their avenging Israel of their enemies, and purging them from their idolatries.\n\n4. During the government of the Judges, God was in an especial manner the king of Israel. It is not improbably supposed, that the prophet Samuel was the penman of this book.",
+  "synopses": {
+    "1": "The conquests made by Judah and Simeon, ver. 1-20. Benjamin failed, ver. 21. The house of Joseph took Bethel, ver. 22-26. But Manasseh did not drive out the Canaanites, ver. 27, 28. Nor Ephraim, ver. 29. Nor Zebulun, ver. 30. Nor Asher, ver. 31, 32. Nor Naphtali, ver. 33. Nor Daniel, ver. 34-36.",
+    "2": "An angel reproves Israel, who bewail their sins, ver. 1-5. They served God during the life of Joshua and his contemporaries, ver. 4-9. Their frequent revolts to idolatry, ver. 10-19. God stops their success, ver. 20-23.",
+    "3": "A general account of Israel's enemies, ver. 1-7. A particular account of Othniel, ver. 8-11, Of Ehud, ver. 12-30. and of Shamgar, ver. 31.",
+    "4": "Israel revolting from God is oppressed by Jabin, ver. 1-3. Deborah concerts their deliverance with Barak, ver. 4-9. Barak takes the field and conquers, ver. 10-16. Sisera flies and is killed, ver. 17-21. Barak sees him, and Israel is delivered, ver. 22-24.",
+    "5": "Deborah's song begins with praise, ver. 1-3. Compares God's present appearance for them with his appearance on Mount Sinai, ver. 4-5. Describes the condition they were in before, ver. 6-8. Calls all the delivered to join in praise, ver. 9-13. Commends those tribes that were forward in the war, and censures those that declined the service, ver. 14-19. Takes notice how God fought for them, and how Jael slew Sisera, ver. 20-30. Concludes with prayer, ver.. 31.",
+    "6": "The calamities of Israel by the Midianites, ver. 1-6. The message God sent them by a prophet, ver. 7-10. God's commission to Gideon, confirmed by a sign, ver. 11-24. He breaks down the altar of Baal, ver. 25-32. The preparation for war, and encouragement by another sign, ver. 33-40.",
+    "7": "God's direction to Gideon for modelling his army, ver. 1-8. The dream of the Midianite, ver. 9-15. His manner of attacking the camp of Midian, ver. 16-20. Their total overthrow, ver. 21-25.",
+    "8": "Gideon pacifies the Ephraimites, ver. 1-3. Pursues the Midianites, ver. 4-12. Chastises the men of Succoth and Penuel, ver. 13-17. Slays the two kings of Midian, ver. 18-21. Declines the government of Israel, ver. 22, 23. Makes an ephod, ver. 24-27. Keeps the country quiet forty years, ver. 28. Dies, leaving a numerous family, ver, 29-32. Israel quickly forget God and him, ver. 33-35.",
+    "9": "Abimelech usurps the government at Shechem, ver. 1-6. Jotham's parable, ver. 7-21. Strife between Abimelech and the Shechemites, ver. 22-41. The slaughter of the Shechemites, ver. 42-49. The death of Abimelech, fulfilling Jotham's curse, ver. 50- 57.",
+    "10": "The government of Tola and Jair, ver. 1-5. Israel's sin and trouble, ver. 6-9. Their repentance and reformation, which found acceptance with God, ver. 10-16. Preparation for their deliverance, ver. 17, 18.",
+    "11": "The birth of Jephthah, rejected by his brethren, ver. 1-3. The Gileadites chuse him for their general, ver. 4-11. His treating with the king of Ammon, ver. 12-28. His war with, and victory over the Ammonites, ver. 29-33. His vow and the performance of it, ver. 34-40.",
+    "12": "Jephthah's encounter with, and slaughter of the Ephraimites, ver. 1-6. His death, ver. 7 A short account of three other Judges ver. 8-15.",
+    "13": "Samson was an eminent believer, Heb. xi, 13, 32, and a glorious type of him who with his own arm wrought salvation. The occasion of raising him up, ver. 1. His birth foretold by an angel, ver. 2-5. His mother relates this to his father, ver. 6, 7. The angel repeats it to them both, ver. 8-14. Manoah offers to entertain him and asks his name, ver. 15-18. He discovers himself at parting, ver. 19-23. Samson is born, ver. 24, 25.",
+    "14": "Samson's marriage with a Philistine, and killing a lion, ver. 1-7. He finds honey in the carcase, ver. 8, 9. His riddle, ver. 10- 14. Unriddled by means of his wife, ver. 15-18. He kills thirty Philistines, and leaves her, ver. 19,",
+    "15": "From the treachery of his wife and her father, Samson takes occasion to burn their corn, ver. 1-5. He smites the Philistines with a great slaughter, ver. 6-8. He slays a thousand of them with the jaw-bone of an ass, ver. 9-17. He is distressed, and supplied with water, ver. 18-20.",
+    "16": "Samson is greatly endangered by his intercourse with an harlot, ver. 1-3. Betrayed by Delilah to the Philistines thrice, ver. 4-14. Weakened and effectually betrayed, ver. 15-20. Seized, blinded, bound, imprisoned and made sport of, ver. 21-25. Avenged of the Philistines, ver. 26-31.",
+    "17": "Micah provides an image for his God, ver. 1-6. And a Levite for his priest, ver. 7-13.",
+    "18": "The Danish spies call at Micah's house, ver. 1-6. The report they bring back, ver. 7-10. The Danites send forces, who by the way plunder Micah of his gods, ver. 11-26. They take Laish and set up idolatry there, ver. 27-31.",
+    "19": "The adultery of the Levite's concubine, ver. 1, 2. The reconciliation to her, and entertainment at her father's, ver. 3-9. His journey homeward as far as Gibeah, ver. 10-15. An Ephraimite takes him in, ver. 16-21. The men of Gibeah assault the house, ver. 22-24. They force his concubine to death, ver. 25- 28. He sends notice of it to all the tribes of Israel, ver. 29, 30",
+    "20": "The Levite's case heard in a general convention of the tribes, ver. 1-7. They resolve to avenge his quarrel, ver. 8-11. The Benjamites assemble in defense of the criminals, ver. 12-17. The defeat of Israel in the two first battles, ver. 18-25. They humble themselves before God, ver. 26-28. The total rout of the Benjamites, ver. 29-48.",
+    "21": "The lamentation of Israel over Benjamin, ver. 1-7. They procure wives for the remaining Benjamites of the virgins of Jabesh-Gilead, ver. 8-15. And of the daughters of Shiloh, ver. 16- 25."
+  },
   "notes": [
-    {
-      "chapter": 1,
-      "verse_start": 1,
-      "verse_end": 1,
-      "lemma": "",
-      "comment": "They were miserably corrupted, and miserably oppressed. Yet we may hope, the tabernacle service was kept up, and that many attended it."
-    },
-    {
-      "chapter": 1,
-      "verse_start": 2,
-      "verse_end": 2,
-      "lemma": "",
-      "comment": "It seems, each tribe had its government within itself, and acted separately, without any common head. This occasioned many differences among themselves."
-    },
-    {
-      "chapter": 1,
-      "verse_start": 3,
-      "verse_end": 3,
-      "lemma": "",
-      "comment": "The government of the Judges was not constant but occasional. By their judging Israel is meant chiefly, their avenging Israel of their enemies, and purging them from their idolatries."
-    },
-    {
-      "chapter": 1,
-      "verse_start": 4,
-      "verse_end": 4,
-      "lemma": "",
-      "comment": "During the government of the Judges, God was in an especial manner the king of Israel. It is not improbably supposed, that the prophet Samuel was the penman of this book. The conquests made by Judah and Simeon, ver. 1-20. Benjamin failed, ver. 21. The house of Joseph took Bethel, ver. 22-26. But Manasseh did not drive out the Canaanites, ver. 27, 28. Nor Ephraim, ver. 29. Nor Zebulun, ver. 30. Nor Asher, ver. 31, 32. Nor Naphtali, ver. 33. Nor Daniel, ver. 34-36."
-    },
     {
       "chapter": 1,
       "verse_start": 1,
@@ -185,7 +180,7 @@
       "verse_start": 36,
       "verse_end": 36,
       "lemma": "Akrabbim",
-      "comment": "Which was in the southern part of Canaan, Josh. xv, 2, 3 , from whence it went up towards the north. This is added to shew the great power and large extent of this people. An angel reproves Israel, who bewail their sins, ver. 1-5. They served God during the life of Joshua and his contemporaries, ver. 4-9. Their frequent revolts to idolatry, ver. 10-19. God stops their success, ver. 20-23."
+      "comment": "Which was in the southern part of Canaan, Josh. xv, 2, 3 , from whence it went up towards the north. This is added to shew the great power and large extent of this people."
     },
     {
       "chapter": 2,
@@ -297,7 +292,7 @@
       "verse_start": 22,
       "verse_end": 22,
       "lemma": "May prove",
-      "comment": "That I may try and see whether Israel will be true and faithful to me, or whether they will suffer themselves to be corrupted by the counsels and examples of their bad neighbours. A general account of Israel's enemies, ver. 1-7. A particular account of Othniel, ver. 8-11, Of Ehud, ver. 12-30. and of Shamgar, ver. 31."
+      "comment": "That I may try and see whether Israel will be true and faithful to me, or whether they will suffer themselves to be corrupted by the counsels and examples of their bad neighbours."
     },
     {
       "chapter": 3,
@@ -479,7 +474,7 @@
       "verse_start": 31,
       "verse_end": 31,
       "lemma": "An ox goad",
-      "comment": "As Samson did a thousand with the jaw-bone of an ass; both being miraculous actions, and not at all incredible to him that believes a God, who could easily give strength to effect this. It is probable Shamgar was following the plough, when the Philistines made an inroad into the country. And having neither sword nor spear, when God put it into his heart to oppose them, he took the instrument that was next at hand. It is no matter how weak the weapon is, if God direct and strengthen the arm. Israel revolting from God is oppressed by Jabin, ver. 1-3. Deborah concerts their deliverance with Barak, ver. 4-9. Barak takes the field and conquers, ver. 10-16. Sisera flies and is killed, ver. 17-21. Barak sees him, and Israel is delivered, ver. 22-24."
+      "comment": "As Samson did a thousand with the jaw-bone of an ass; both being miraculous actions, and not at all incredible to him that believes a God, who could easily give strength to effect this. It is probable Shamgar was following the plough, when the Philistines made an inroad into the country. And having neither sword nor spear, when God put it into his heart to oppose them, he took the instrument that was next at hand. It is no matter how weak the weapon is, if God direct and strengthen the arm."
     },
     {
       "chapter": 4,
@@ -598,7 +593,7 @@
       "verse_start": 21,
       "verse_end": 21,
       "lemma": "A nail of the tent",
-      "comment": "Wherewith they used to fasten the tent, which consequently was long and sharp. This might seem a very bold attempt, but it must be considered, that she was encouraged to it, by observing that the heavens and all the elements conspired against him, as one devoted to destruction. In the following son, Deborah doth not commend Jael's words, ver. 18. Turn in my Lord, fear not; but only her action: touching which, this one consideration may abundantly suffice to stop the mouths of objectors. It cannot be denied, that every discourse which is recorded in scripture, is not divinely inspired, because some of them were uttered by the devil, and others by holy men, but mistaken. This being so, the worst that any can infer from this place is, that this song, tho' indited by a good woman, was not divinely inspired, but only composed by a person transported with joy for the deliverance of God's people, but subject to mistake; who therefore, out of zeal to commend the instrument of so great a deliverance, might overlook the indirectness of the means, and commend that which should have been disliked, And if they farther object, that it was composed by a prophetess, and therefore must be divinely inspired; it may be replied, that every expression of a true prophet was not divinely inspired; as is evident from Samuel's mistake concerning Eliab, whom he thought to be the Lord's anointed, 1 Sam. xvi, 6. This is said upon supposition that Jael acted deceitfully in this affair; but if we suppose, which is much more likely, that Jael fully intended to afford Sisera the shelter and protection which he sought of her, but was afterwards by the immediate direction of heaven ordered to kill him, the whole difficulty vanishes, and the character both of Jael and of Deborah remains unimpeached. Deborah's song begins with praise, ver. 1-3. Compares God's present appearance for them with his appearance on Mount Sinai, ver. 4-5. Describes the condition they were in before, ver. 6-8. Calls all the delivered to join in praise, ver. 9-13. Commends those tribes that were forward in the war, and censures those that declined the service, ver. 14-19. Takes notice how God fought for them, and how Jael slew Sisera, ver. 20-30. Concludes with prayer, ver.. 31."
+      "comment": "Wherewith they used to fasten the tent, which consequently was long and sharp. This might seem a very bold attempt, but it must be considered, that she was encouraged to it, by observing that the heavens and all the elements conspired against him, as one devoted to destruction. In the following son, Deborah doth not commend Jael's words, ver. 18. Turn in my Lord, fear not; but only her action: touching which, this one consideration may abundantly suffice to stop the mouths of objectors. It cannot be denied, that every discourse which is recorded in scripture, is not divinely inspired, because some of them were uttered by the devil, and others by holy men, but mistaken. This being so, the worst that any can infer from this place is, that this song, tho' indited by a good woman, was not divinely inspired, but only composed by a person transported with joy for the deliverance of God's people, but subject to mistake; who therefore, out of zeal to commend the instrument of so great a deliverance, might overlook the indirectness of the means, and commend that which should have been disliked, And if they farther object, that it was composed by a prophetess, and therefore must be divinely inspired; it may be replied, that every expression of a true prophet was not divinely inspired; as is evident from Samuel's mistake concerning Eliab, whom he thought to be the Lord's anointed, 1 Sam. xvi, 6. This is said upon supposition that Jael acted deceitfully in this affair; but if we suppose, which is much more likely, that Jael fully intended to afford Sisera the shelter and protection which he sought of her, but was afterwards by the immediate direction of heaven ordered to kill him, the whole difficulty vanishes, and the character both of Jael and of Deborah remains unimpeached."
     },
     {
       "chapter": 5,
@@ -780,7 +775,7 @@
       "verse_start": 31,
       "verse_end": 31,
       "lemma": "So let",
-      "comment": "That is, so suddenly, so surely, so effectual and irrecoverably. Deborah was a prophetess and this prayer was a prediction, that in due time all God's enemies shall perish. In his might - When he first riseth, and so goeth on in his course, which he doth with great might, even as a strong man that runneth a race, and so as no creature can stop, or hinder him; even so irresistible let thy people be. Such shall be the honour and such the joy of all that love God in sincerity, and they shall shine forever as the sun in the kingdom of their father. The calamities of Israel by the Midianites, ver. 1-6. The message God sent them by a prophet, ver. 7-10. God's commission to Gideon, confirmed by a sign, ver. 11-24. He breaks down the altar of Baal, ver. 25-32. The preparation for war, and encouragement by another sign, ver. 33-40."
+      "comment": "That is, so suddenly, so surely, so effectual and irrecoverably. Deborah was a prophetess and this prayer was a prediction, that in due time all God's enemies shall perish. In his might - When he first riseth, and so goeth on in his course, which he doth with great might, even as a strong man that runneth a race, and so as no creature can stop, or hinder him; even so irresistible let thy people be. Such shall be the honour and such the joy of all that love God in sincerity, and they shall shine forever as the sun in the kingdom of their father."
     },
     {
       "chapter": 6,
@@ -1011,7 +1006,7 @@
       "verse_start": 40,
       "verse_end": 40,
       "lemma": "And God did so",
-      "comment": "See how tender God is, even of the weak; and how ready to condescend to their infirmities! These signs were very expressive. They are going to engage the Midianites. Could God distinguish between a small fleece of Israel, and the vast floor of Midian? Yes, by this token it appears that he can. Is Gideon desirous, that the dew of divine grace might descend on himself in particular? He sees the fleece wet with dew, to assure him of it. Does he desire, that God will be as the dew to all Israel? Behold all the ground is wet! God's direction to Gideon for modelling his army, ver. 1-8. The dream of the Midianite, ver. 9-15. His manner of attacking the camp of Midian, ver. 16-20. Their total overthrow, ver. 21-25."
+      "comment": "See how tender God is, even of the weak; and how ready to condescend to their infirmities! These signs were very expressive. They are going to engage the Midianites. Could God distinguish between a small fleece of Israel, and the vast floor of Midian? Yes, by this token it appears that he can. Is Gideon desirous, that the dew of divine grace might descend on himself in particular? He sees the fleece wet with dew, to assure him of it. Does he desire, that God will be as the dew to all Israel? Behold all the ground is wet!"
     },
     {
       "chapter": 7,
@@ -1144,7 +1139,7 @@
       "verse_start": 25,
       "verse_end": 25,
       "lemma": "The other side of Jordan",
-      "comment": "For Gideon in the pursuit had passed over Jordan. Oreb and Zeeb had probably taken shelter, the one in a rock, the other by a wine-press. But the places of their shelter were made the places of their slaughter, and the memory of it preserved in the names of the places. Gideon pacifies the Ephraimites, ver. 1-3. Pursues the Midianites, ver. 4-12. Chastises the men of Succoth and Penuel, ver. 13-17. Slays the two kings of Midian, ver. 18-21. Declines the government of Israel, ver. 22, 23. Makes an ephod, ver. 24-27. Keeps the country quiet forty years, ver. 28. Dies, leaving a numerous family, ver, 29-32. Israel quickly forget God and him, ver. 33-35."
+      "comment": "For Gideon in the pursuit had passed over Jordan. Oreb and Zeeb had probably taken shelter, the one in a rock, the other by a wine-press. But the places of their shelter were made the places of their slaughter, and the memory of it preserved in the names of the places."
     },
     {
       "chapter": 8,
@@ -1312,7 +1307,7 @@
       "verse_start": 33,
       "verse_end": 33,
       "lemma": "As soon as, &c.",
-      "comment": "Whereby we see the temper of this people, who did no longer cleave to God, than they were in a manner constrained to it, by the presence and authority of their Judges. Baalim - This was the general name including all their idols, one of which here follows. Baal-berith - That is, the Lord of the covenant; so called, either from the covenant wherewith the worshippers of this God bound themselves to maintain his worship, or to defend one another therein; or rather, because he was reputed the God and judge of all covenants, and promises, and contracts, to whom it belonged to maintain them, and to punish the violaters of them; and such a God both the Grecians and the Roman had. Abimelech usurps the government at Shechem, ver. 1-6. Jotham's parable, ver. 7-21. Strife between Abimelech and the Shechemites, ver. 22-41. The slaughter of the Shechemites, ver. 42-49. The death of Abimelech, fulfilling Jotham's curse, ver. 50- 57."
+      "comment": "Whereby we see the temper of this people, who did no longer cleave to God, than they were in a manner constrained to it, by the presence and authority of their Judges. Baalim - This was the general name including all their idols, one of which here follows. Baal-berith - That is, the Lord of the covenant; so called, either from the covenant wherewith the worshippers of this God bound themselves to maintain his worship, or to defend one another therein; or rather, because he was reputed the God and judge of all covenants, and promises, and contracts, to whom it belonged to maintain them, and to punish the violaters of them; and such a God both the Grecians and the Roman had."
     },
     {
       "chapter": 9,
@@ -1592,7 +1587,7 @@
       "verse_start": 57,
       "verse_end": 57,
       "lemma": "Render upon their heads",
-      "comment": "Thus God preserved the honour of his government, and gave warning to all ages, to expect blood for blood. The government of Tola and Jair, ver. 1-5. Israel's sin and trouble, ver. 6-9. Their repentance and reformation, which found acceptance with God, ver. 10-16. Preparation for their deliverance, ver. 17, 18."
+      "comment": "Thus God preserved the honour of his government, and gave warning to all ages, to expect blood for blood."
     },
     {
       "chapter": 10,
@@ -1690,7 +1685,7 @@
       "verse_start": 17,
       "verse_end": 17,
       "lemma": "Mizpeh",
-      "comment": "That Mizpeh which was beyond Jordan. The birth of Jephthah, rejected by his brethren, ver. 1-3. The Gileadites chuse him for their general, ver. 4-11. His treating with the king of Ammon, ver. 12-28. His war with, and victory over the Ammonites, ver. 29-33. His vow and the performance of it, ver. 34-40."
+      "comment": "That Mizpeh which was beyond Jordan."
     },
     {
       "chapter": 11,
@@ -1893,7 +1888,7 @@
       "verse_start": 40,
       "verse_end": 40,
       "lemma": "The daughter of Jephthah",
-      "comment": "It is really astonishing, that the general stream of commentators, should take it for granted, that Jephthah murdered his daughter! But, says Mr. Henry, \"We do not find any law, usage or custom, in all the Old Testament, which doth in the least intimate, that a single life was any branch or article of religion.\" And do we find any law, usage or custom there, which doth in the least intimate, that cutting the throat of an only child, was any branch or article of religion? If only a dog had met Jephthah, would he have offered up that for a burnt-offering? No: because God had expressly forbidden this. And had he not expressly forbidden murder? But Mr. Poole thinks the story of Agamemnon's offering up Iphigenia took its rise from this. Probably it did. But then let it be observed, Iphigenia was not murdered. Tradition said, that Diana sent an hind in her stead, and took the maid to live in the woods with her. Jephthah's encounter with, and slaughter of the Ephraimites, ver. 1-6. His death, ver. 7 A short account of three other Judges ver. 8-15."
+      "comment": "It is really astonishing, that the general stream of commentators, should take it for granted, that Jephthah murdered his daughter! But, says Mr. Henry, \"We do not find any law, usage or custom, in all the Old Testament, which doth in the least intimate, that a single life was any branch or article of religion.\" And do we find any law, usage or custom there, which doth in the least intimate, that cutting the throat of an only child, was any branch or article of religion? If only a dog had met Jephthah, would he have offered up that for a burnt-offering? No: because God had expressly forbidden this. And had he not expressly forbidden murder? But Mr. Poole thinks the story of Agamemnon's offering up Iphigenia took its rise from this. Probably it did. But then let it be observed, Iphigenia was not murdered. Tradition said, that Diana sent an hind in her stead, and took the maid to live in the woods with her."
     },
     {
       "chapter": 12,
@@ -1949,7 +1944,7 @@
       "verse_start": 15,
       "verse_end": 15,
       "lemma": "Mount of the Amalekites",
-      "comment": "So called from some remarkable exploit, done by, or upon the Amalekites in that place. It is strange, that in the history of all these Judges, there is not so much as once mention of the high-priest, or of any other priest or Levite, appearing either for council or action in any public affair, from Phinehas to Eli, which may well be computed two hundred and fifty years! Surely this intimates, that the institution was chiefly intended to be typical, and that the benefits which were promised by it, were to be chiefly looked for in its anti-type, the everlasting priesthood of Christ, in comparison of which that priesthood had no glory. Samson was an eminent believer, Heb. xi, 13, 32, and a glorious type of him who with his own arm wrought salvation. The occasion of raising him up, ver. 1. His birth foretold by an angel, ver. 2-5. His mother relates this to his father, ver. 6, 7. The angel repeats it to them both, ver. 8-14. Manoah offers to entertain him and asks his name, ver. 15-18. He discovers himself at parting, ver. 19-23. Samson is born, ver. 24, 25."
+      "comment": "So called from some remarkable exploit, done by, or upon the Amalekites in that place. It is strange, that in the history of all these Judges, there is not so much as once mention of the high-priest, or of any other priest or Levite, appearing either for council or action in any public affair, from Phinehas to Eli, which may well be computed two hundred and fifty years! Surely this intimates, that the institution was chiefly intended to be typical, and that the benefits which were promised by it, were to be chiefly looked for in its anti-type, the everlasting priesthood of Christ, in comparison of which that priesthood had no glory."
     },
     {
       "chapter": 13,
@@ -2068,7 +2063,7 @@
       "verse_start": 25,
       "verse_end": 25,
       "lemma": "To move",
-      "comment": "That is, to stir him up to heroical designs; to shew forth its power in the frame of his mind, and in the strength of his body, discovered to his neighbours in extraordinary actions; to encline his heart to great attempts for the help and deliverance of God's people, to give some essays of it to his brethren, and to seek all opportunities for it. Of Daniel - A place so called, either from the expedition of the Danites, chap. xviii, 11, 12, which though placed after this history, was done before it: or from some other camp which the Danites had formed there, to give some check to the incursions of the Philistines. Samson's marriage with a Philistine, and killing a lion, ver. 1-7. He finds honey in the carcase, ver. 8, 9. His riddle, ver. 10- 14. Unriddled by means of his wife, ver. 15-18. He kills thirty Philistines, and leaves her, ver. 19,"
+      "comment": "That is, to stir him up to heroical designs; to shew forth its power in the frame of his mind, and in the strength of his body, discovered to his neighbours in extraordinary actions; to encline his heart to great attempts for the help and deliverance of God's people, to give some essays of it to his brethren, and to seek all opportunities for it. Of Daniel - A place so called, either from the expedition of the Danites, chap. xviii, 11, 12, which though placed after this history, was done before it: or from some other camp which the Danites had formed there, to give some check to the incursions of the Philistines."
     },
     {
       "chapter": 14,
@@ -2166,7 +2161,7 @@
       "verse_start": 20,
       "verse_end": 20,
       "lemma": "Was given",
-      "comment": "By her father. Whom he had used - That is, to the chief of the bride-men, to whom he had shewed most respect and kindness. From the treachery of his wife and her father, Samson takes occasion to burn their corn, ver. 1-5. He smites the Philistines with a great slaughter, ver. 6-8. He slays a thousand of them with the jaw-bone of an ass, ver. 9-17. He is distressed, and supplied with water, ver. 18-20."
+      "comment": "By her father. Whom he had used - That is, to the chief of the bride-men, to whom he had shewed most respect and kindness."
     },
     {
       "chapter": 15,
@@ -2285,7 +2280,7 @@
       "verse_start": 20,
       "verse_end": 20,
       "lemma": "He judged",
-      "comment": "That is, he pleaded their cause, and avenged them against the Philistines. Of the Philistines - That is, whilst the Philistines had the power and dominion, from which he was not fully to deliver, but only to begin to deliver them. From this place it is manifest, that in the computation of the times of the Judges, the years of servitude or oppression are not to be separated from the years of the Judges, but added to them, and are comprehended within them; which proposition is of great importance for clearing this difficult part of scripture-chronology. Samson is greatly endangered by his intercourse with an harlot, ver. 1-3. Betrayed by Delilah to the Philistines thrice, ver. 4-14. Weakened and effectually betrayed, ver. 15-20. Seized, blinded, bound, imprisoned and made sport of, ver. 21-25. Avenged of the Philistines, ver. 26-31."
+      "comment": "That is, he pleaded their cause, and avenged them against the Philistines. Of the Philistines - That is, whilst the Philistines had the power and dominion, from which he was not fully to deliver, but only to begin to deliver them. From this place it is manifest, that in the computation of the times of the Judges, the years of servitude or oppression are not to be separated from the years of the Judges, but added to them, and are comprehended within them; which proposition is of great importance for clearing this difficult part of scripture-chronology."
     },
     {
       "chapter": 16,
@@ -2446,7 +2441,7 @@
       "verse_start": 31,
       "verse_end": 31,
       "lemma": "Buried",
-      "comment": "While the Philistines were under such grief, and consternation, that they had neither heart nor leisure to hinder them. Micah provides an image for his God, ver. 1-6. And a Levite for his priest, ver. 7-13."
+      "comment": "While the Philistines were under such grief, and consternation, that they had neither heart nor leisure to hinder them."
     },
     {
       "chapter": 17,
@@ -2530,7 +2525,7 @@
       "verse_start": 13,
       "verse_end": 13,
       "lemma": "Do me good",
-      "comment": "I am assured God will bless me. So blind and grossly partial he was in his judgment, to think that one right circumstance would answer for all his substantial errors, in making and worshipping images against God's express command, in worshipping God in a forbidden place, by a priest illegally appointed. The Danish spies call at Micah's house, ver. 1-6. The report they bring back, ver. 7-10. The Danites send forces, who by the way plunder Micah of his gods, ver. 11-26. They take Laish and set up idolatry there, ver. 27-31."
+      "comment": "I am assured God will bless me. So blind and grossly partial he was in his judgment, to think that one right circumstance would answer for all his substantial errors, in making and worshipping images against God's express command, in worshipping God in a forbidden place, by a priest illegally appointed."
     },
     {
       "chapter": 18,
@@ -2677,7 +2672,7 @@
       "verse_start": 30,
       "verse_end": 30,
       "lemma": "Image",
-      "comment": "Having succeeded in their expedition according to the prediction which, as they supposed, they had from this image, they had a great veneration for it. The captivity - When the whole land of the ten tribes, whereof Daniel was one, was conquered, and the people carried captive by the Assyrian, 2 Kings xvii, 6, 23, which is called by way of eminency, the captivity. It is not said, that the graven image was there so long, for that is restrained to a shorter date, even to the continuance of the ark in Shiloh, ver. 31, which was removed thence, 1 Sam. iv, 3-5. But only that Jonathan's posterity, (so his name is at last mentioned) were priests to this tribe or family of Daniel, which they might be under all the changes, even 'till the Assyrian captivity, sometimes more openly, sometimes more secretly, sometimes in one way of idolatry, and sometimes in another. The adultery of the Levite's concubine, ver. 1, 2. The reconciliation to her, and entertainment at her father's, ver. 3-9. His journey homeward as far as Gibeah, ver. 10-15. An Ephraimite takes him in, ver. 16-21. The men of Gibeah assault the house, ver. 22-24. They force his concubine to death, ver. 25- 28. He sends notice of it to all the tribes of Israel, ver. 29, 30"
+      "comment": "Having succeeded in their expedition according to the prediction which, as they supposed, they had from this image, they had a great veneration for it. The captivity - When the whole land of the ten tribes, whereof Daniel was one, was conquered, and the people carried captive by the Assyrian, 2 Kings xvii, 6, 23, which is called by way of eminency, the captivity. It is not said, that the graven image was there so long, for that is restrained to a shorter date, even to the continuance of the ark in Shiloh, ver. 31, which was removed thence, 1 Sam. iv, 3-5. But only that Jonathan's posterity, (so his name is at last mentioned) were priests to this tribe or family of Daniel, which they might be under all the changes, even 'till the Assyrian captivity, sometimes more openly, sometimes more secretly, sometimes in one way of idolatry, and sometimes in another."
     },
     {
       "chapter": 19,
@@ -2775,7 +2770,7 @@
       "verse_start": 30,
       "verse_end": 30,
       "lemma": "Speak",
-      "comment": "Let us meet together, and seriously consider, and every one freely speak what is to be done in this case. The Levite's case heard in a general convention of the tribes, ver. 1-7. They resolve to avenge his quarrel, ver. 8-11. The Benjamites assemble in defense of the criminals, ver. 12-17. The defeat of Israel in the two first battles, ver. 18-25. They humble themselves before God, ver. 26-28. The total rout of the Benjamites, ver. 29-48."
+      "comment": "Let us meet together, and seriously consider, and every one freely speak what is to be done in this case."
     },
     {
       "chapter": 20,
@@ -2964,7 +2959,7 @@
       "verse_start": 48,
       "verse_end": 48,
       "lemma": "Turned again",
-      "comment": "Having destroyed those that came to Gibeah, and into the field, now they follow them home to their several habitations. Men - Comprehensively taken, so as to include women and children. If this seem harsh and bloody, either it may be ascribed to military fury; or perhaps it may be partly justified, from that command of God in a parallel case, Deut. xiii, 15, and from that solemn oath by which they had devoted to death all that came not up to Mizpeh, chap. xxi, 5, which none of the Benjamites did. The lamentation of Israel over Benjamin, ver. 1-7. They procure wives for the remaining Benjamites of the virgins of Jabesh-Gilead, ver. 8-15. And of the daughters of Shiloh, ver. 16- 25."
+      "comment": "Having destroyed those that came to Gibeah, and into the field, now they follow them home to their several habitations. Men - Comprehensively taken, so as to include women and children. If this seem harsh and bloody, either it may be ascribed to military fury; or perhaps it may be partly justified, from that command of God in a parallel case, Deut. xiii, 15, and from that solemn oath by which they had devoted to death all that came not up to Mizpeh, chap. xxi, 5, which none of the Benjamites did."
     },
     {
       "chapter": 21,
